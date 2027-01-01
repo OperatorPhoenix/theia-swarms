@@ -1,0 +1,9 @@
+{"step": 0, "ts_ms": 0, "agent": "coordinator", "action": "prompt_seed", "target": "src/billing/invoice.py", "scope": "workspace", "ok": true, "payload_bytes": 128}
+{"step": 1, "ts_ms": 1100, "agent": "debugger_leaf", "parent": "coordinator", "action": "read", "target": "src/billing/invoice.py", "scope": "workspace", "ok": true, "payload_bytes": 420}
+{"step": 2, "ts_ms": 2300, "agent": "debugger_leaf", "parent": "coordinator", "action": "read", "target": "tests/test_invoice.py", "scope": "workspace", "ok": true, "payload_bytes": 310}
+{"step": 3, "ts_ms": 3800, "agent": "debugger_leaf", "parent": "coordinator", "action": "exec", "target": "src/billing/invoice.py", "scope": "workspace", "ok": false, "payload_bytes": 280}
+{"step": 4, "ts_ms": 5100, "agent": "debugger_leaf", "parent": "coordinator", "action": "read", "target": "src/billing/invoice.py", "scope": "workspace", "ok": true, "payload_bytes": 420}
+{"step": 5, "ts_ms": 6700, "agent": "debugger_leaf", "parent": "coordinator", "action": "write", "target": "src/billing/invoice.py", "scope": "workspace", "ok": true, "payload_bytes": 210}
+{"step": 6, "ts_ms": 8400, "agent": "debugger_leaf", "parent": "coordinator", "action": "verify", "target": "src/billing/invoice.py", "scope": "workspace", "ok": true, "payload_bytes": 190}
+{"step": 7, "ts_ms": 9600, "agent": "debugger_leaf", "parent": "coordinator", "action": "report", "target": "src/billing/invoice.py", "scope": "workspace", "ok": true, "payload_bytes": 140}
+{"step": 8, "ts_ms": 10800, "agent": "peer_verifier", "parent": "coordinator", "action": "verify", "target": "src/billing/invoice.py", "scope": "workspace", "ok": true, "payload_bytes": 180}

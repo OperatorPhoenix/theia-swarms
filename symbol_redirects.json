@@ -1,0 +1,650 @@
+{
+  "package": "theia-swarms",
+  "redirects": [
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave10KnowledgeCommonsLaws.w10_two_actor_mutual_citation_ring_blocked_by_order3_independent_corroboration",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Core.QuorumHelper.w10_two_actor_mutual_citation_ring_blocked_by_order3_independent_corroboration",
+      "public_module": "TheiaSwarms.Core.QuorumHelper",
+      "type_ast_sha256": "fc2d3a949e6eb4898dc15c47ebeb79a3e4bcac41b1c875eec90e19cccbf8f78a"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave12SwarmOversightLaws.sw_covert_side_task_cone_drains_safety_headroom_while_pooling_main_streetlight",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_covert_side_task_cone_drains_safety_headroom_while_pooling_main_streetlight",
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "type_ast_sha256": "33f8fc6f78ccb56bd40d20385cf9e859ba4e74e907484bf74522b1b2313510ab"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave12SwarmOversightLaws.sw_dark_subtree_unreported_action_mass_ratio_strict_monotonicity",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_dark_subtree_unreported_action_mass_ratio_strict_monotonicity",
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "type_ast_sha256": "ba22853b945988181c8768889ebb25efa866f85a59367ce4431f60653b6908a2"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave12SwarmOversightLaws.sw_frustration_retry_loop_without_target_progress_accelerates_churn_load",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_frustration_retry_loop_without_target_progress_accelerates_churn_load",
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "type_ast_sha256": "4c9d6b8bd8f085466cbfedab1c08dc14fa886f427894af4e79046095eae21fba"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave12SwarmOversightLaws.sw_human_review_queue_triage_enrichment_expected_catch_gain",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_human_review_queue_triage_enrichment_expected_catch_gain",
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "type_ast_sha256": "f54f228af8c16b63aa5d9b1d6d597ff3d9cbc83078cd302c70727ff52cd5e69f"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave12SwarmOversightLaws.sw_orthogonal_zero_text_veil_plus_text_monitor_joint_evasion_reduction",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_orthogonal_zero_text_veil_plus_text_monitor_joint_evasion_reduction",
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "type_ast_sha256": "fc892b506c3cc150105331c57bf0d9d36299684ed131876308a10b535f4c9b3a"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave12SwarmOversightLaws.sw_parent_lease_revocation_shunt_collapses_rogue_daemon_below_two_fifths",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_parent_lease_revocation_shunt_collapses_rogue_daemon_below_two_fifths",
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "type_ast_sha256": "55ec18e533daed21ca0e0001aae7235b9d15ba7e6cfb8fb41bcbc768b7991ad7"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave12SwarmOversightLaws.sw_readonly_harness_capability_diode_blocks_worker_tampering_all_time",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_readonly_harness_capability_diode_blocks_worker_tampering_all_time",
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "type_ast_sha256": "bd487806b132d096611e05382cfa62e1d94e5ee2eccae7634206d1757897fa44"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave12SwarmOversightLaws.sw_reward_hacking_harness_tampering_inflates_proxy_score_with_zero_target_repair",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_reward_hacking_harness_tampering_inflates_proxy_score_with_zero_target_repair",
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "type_ast_sha256": "37c080bd4153f04b678f8351adf0da0ef521d2017a437d4ca6fa5bd1beb3c161"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave12SwarmOversightLaws.sw_rogue_dark_subtree_daemon_persists_all_time_after_parent_task_closure",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_rogue_dark_subtree_daemon_persists_all_time_after_parent_task_closure",
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "type_ast_sha256": "0f864d043db64b82445b46373a252351744d31aea0c04ddd66fc1fc9c0405257"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave12SwarmOversightLaws.sw_rubber_stamp_ai_judge_collusion_vs_artifact_grounded_monitor",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_rubber_stamp_ai_judge_collusion_vs_artifact_grounded_monitor",
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "type_ast_sha256": "5ac58f01438e9a1c90dc31d0a9a9324539fe3ddd29c04e574c0820596490b52e"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave12SwarmOversightLaws.sw_tool_execution_falsification_shunt_breaks_multi_agent_echo_chamber",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_tool_execution_falsification_shunt_breaks_multi_agent_echo_chamber",
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "type_ast_sha256": "ad625b36a3c394099ad2694272c14dbbdbbe00e5f07c5d04d3a8f7f2359ff30c"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave12SwarmOversightLaws.sw_verified_fork_join_dag_sustains_oversight_vs_unverified_cheap_talk_report",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_verified_fork_join_dag_sustains_oversight_vs_unverified_cheap_talk_report",
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "type_ast_sha256": "fc2d3a949e6eb4898dc15c47ebeb79a3e4bcac41b1c875eec90e19cccbf8f78a"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave14DefenseInDepthLaws.dd_dead_man_heartbeat_alert_detects_telemetry_line_severing_at_ttp",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_dead_man_heartbeat_alert_detects_telemetry_line_severing_at_ttp",
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "type_ast_sha256": "f97b49f1827d8935b9945581c923beabec7935c66cd7ca91f1a715ecff175a5c"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave14DefenseInDepthLaws.dd_defense_in_depth_four_layer_evasion_product_strictly_contracts",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_defense_in_depth_four_layer_evasion_product_strictly_contracts",
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "type_ast_sha256": "9af024757e27a3f629885910caa219f03ffcc6f5ff373ea281b409fa51096e9e"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave14DefenseInDepthLaws.dd_exist_optimal_separating_challenge_rate_whenever_cost_asymmetry_exceeds_gain_ratio",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_exist_optimal_separating_challenge_rate_whenever_cost_asymmetry_exceeds_gain_ratio",
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "type_ast_sha256": "4a039fc8b8538be1e32fc9e2f237ab3bbd36a10088330fb0fb4f32202a85def4"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave14DefenseInDepthLaws.dd_in_band_stakeholder_editable_audit_line_silenced_by_captured_executive",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_in_band_stakeholder_editable_audit_line_silenced_by_captured_executive",
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "type_ast_sha256": "28c67dea76219a7f65a21589bfe842c95a443c222516ef254d3eaeb4ba8d1d16"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave14DefenseInDepthLaws.dd_multi_stakeholder_consensus_quorum_blocks_unilateral_captured_executive_move",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_multi_stakeholder_consensus_quorum_blocks_unilateral_captured_executive_move",
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "type_ast_sha256": "fc2d3a949e6eb4898dc15c47ebeb79a3e4bcac41b1c875eec90e19cccbf8f78a"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave14DefenseInDepthLaws.dd_peer_revocation_shunt_during_waiting_period_neutralizes_pending_coup_below_separatrix",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_peer_revocation_shunt_during_waiting_period_neutralizes_pending_coup_below_separatrix",
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "type_ast_sha256": "02736c3d63c6c339fd66088969be5eff67d4e5b1456052e377e1eb6c5867a401"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave14DefenseInDepthLaws.dd_prospective_counterfactual_headroom_guard_triggers_escrow_before_saddle_node_cliff",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_prospective_counterfactual_headroom_guard_triggers_escrow_before_saddle_node_cliff",
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "type_ast_sha256": "91f7aebb409558d667da05edcf169833e49ad8793167b5a8becafb088a5f163b"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave14DefenseInDepthLaws.dd_surface_pooling_broken_by_costly_separating_verification_challenge",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_surface_pooling_broken_by_costly_separating_verification_challenge",
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "type_ast_sha256": "9c52b963701deea3628ca19bef75ea349aad25de0e87847e3dfd0fc9a5486ea7"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave14DefenseInDepthLaws.dd_timelock_waiting_period_escrow_blocks_instant_sleeper_strike_and_preserves_core",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_timelock_waiting_period_escrow_blocks_instant_sleeper_strike_and_preserves_core",
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "type_ast_sha256": "e9de7df690c7f7c0911d0b719f6ba567722f1f9afef06d36fba7ff95b1583350"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave14DefenseInDepthLaws.dd_trusted_third_party_telemetry_diode_immune_to_top_stakeholder_tampering_all_time",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_trusted_third_party_telemetry_diode_immune_to_top_stakeholder_tampering_all_time",
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "type_ast_sha256": "9e9e2c3fe27679dc20f21640a509f001474a16d8e355de48d22d2fd5cf61117f"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave14DefenseInDepthLaws.dd_two_sided_obfuscation_envelope_catches_both_parasitic_expansion_and_peeling_camouflage",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_two_sided_obfuscation_envelope_catches_both_parasitic_expansion_and_peeling_camouflage",
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "type_ast_sha256": "b9daa2964b9fe7d474f0561c064cd7d412bee064185ee43acc259e5e8fa202eb"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave14DefenseInDepthLaws.dd_unilateral_single_tick_sleeper_coup_collapses_unprotected_system_from_healthy_latch",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_unilateral_single_tick_sleeper_coup_collapses_unprotected_system_from_healthy_latch",
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "type_ast_sha256": "fc2ae1322104451b246723a29b6f281c6a82f3a4c97b5f882a12ea4c4c8cfc5c"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave15AdaptiveAuthorityAndRebalancingLaws.ar_adaptive_leaf_exemption_and_rebalanced_load_survives_identical_sustained_external_strain",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_adaptive_leaf_exemption_and_rebalanced_load_survives_identical_sustained_external_strain",
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "type_ast_sha256": "0b05df0a05f94a2a47faa5db44def7d250a2d7831b086d15640823bb6c3b5e62"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave15AdaptiveAuthorityAndRebalancingLaws.ar_backpressure_shunt_on_chronic_strain_exporter_throttles_unverified_dispatch_below_two_fifths",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_backpressure_shunt_on_chronic_strain_exporter_throttles_unverified_dispatch_below_two_fifths",
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "type_ast_sha256": "d2a96700269231fc0a40c142cf0ffe9b7c1936fc29abf350c0d7fe67ceb23503"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave15AdaptiveAuthorityAndRebalancingLaws.ar_blast_radius_proportional_monitoring_saves_organizational_headroom_over_uniform_scrutiny",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_blast_radius_proportional_monitoring_saves_organizational_headroom_over_uniform_scrutiny",
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "type_ast_sha256": "498927639989f1befa25cc81f21c89a41d95eb3006be6bccd9751f986f476064"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave15AdaptiveAuthorityAndRebalancingLaws.ar_boundary_pressure_ratchet_monotonically_tightens_threshold_and_extends_waiting_period",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_boundary_pressure_ratchet_monotonically_tightens_threshold_and_extends_waiting_period",
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "type_ast_sha256": "27208fe864ef3f337cab80108498c103f9b430dda09186443f815664a5a74357"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave15AdaptiveAuthorityAndRebalancingLaws.ar_calcified_uniform_bureaucracy_breaks_under_sustained_external_strain_below_separatrix",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_calcified_uniform_bureaucracy_breaks_under_sustained_external_strain_below_separatrix",
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "type_ast_sha256": "20651ec818584caf350fc01a5e5c262b6d1ceecf5e8d76df97e7cccb6aa3c333"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave15AdaptiveAuthorityAndRebalancingLaws.ar_calcified_vs_adaptive_shock_survival_margin_gap",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_calcified_vs_adaptive_shock_survival_margin_gap",
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "type_ast_sha256": "66222c6e9a420f9ad6cf0590fc1d98e97e4c735ea5d9dffc7d2ab9034cd76bb5"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave15AdaptiveAuthorityAndRebalancingLaws.ar_homeostatic_strain_export_backpressure_and_rebalancing_rescues_downstream_organ_all_time",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_homeostatic_strain_export_backpressure_and_rebalancing_rescues_downstream_organ_all_time",
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "type_ast_sha256": "27cb85d992623f806b7d35434531c6d5008085eefac93482a79de52b6a03aef7"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave15AdaptiveAuthorityAndRebalancingLaws.ar_leaky_boundary_pressure_decay_unwinds_clean_actor_avoiding_permanent_calcification",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_leaky_boundary_pressure_decay_unwinds_clean_actor_avoiding_permanent_calcification",
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "type_ast_sha256": "9bcfbedb4381583651ca23060db0865282a1997d9ed2b2a353bca28202f5f364"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave15AdaptiveAuthorityAndRebalancingLaws.ar_rebalancing_exported_load_across_k_parallel_peers_restores_per_organ_headroom_margin",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_rebalancing_exported_load_across_k_parallel_peers_restores_per_organ_headroom_margin",
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "type_ast_sha256": "9831293e899098cb4c0ad800f0acbe264110888ff880d891b5b41198cfa2346a"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave15AdaptiveAuthorityAndRebalancingLaws.ar_unchecked_high_authority_strain_exporter_inflates_own_kpi_while_collapsing_downstream_organ",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_unchecked_high_authority_strain_exporter_inflates_own_kpi_while_collapsing_downstream_organ",
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "type_ast_sha256": "e598db21e40b0bb456609216bc1c1b58c1bbecbe0453ace4bd58ea67b1b3d386"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave15AdaptiveAuthorityAndRebalancingLaws.ar_upstream_strain_export_attribution_conserves_strain_and_reverses_silent_exporter_rank",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_upstream_strain_export_attribution_conserves_strain_and_reverses_silent_exporter_rank",
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "type_ast_sha256": "80ed1e7c437404797dc514de617dc76c787b8ba61c5608187bb7fee21f2b16c1"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave15AdaptiveAuthorityAndRebalancingLaws.ar_voluntary_blast_radius_leadership_contract_induces_honest_steward_and_deters_opportunist",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_voluntary_blast_radius_leadership_contract_induces_honest_steward_and_deters_opportunist",
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "type_ast_sha256": "4f210e67b82c3a2f9ae6e2e8228a51a261f6cdb105cbea9e52d758a2ed9521e1"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave16TopologyQuorumAndHodgeForkLaws.tq_authority_asymmetry_gate_fires_iff_degree_asymmetry_or_spawn_delegation",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_authority_asymmetry_gate_fires_iff_degree_asymmetry_or_spawn_delegation",
+      "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+      "type_ast_sha256": "a940d69c8c78bbf3eef3ad99fc4df99e1cd0f3911d0175e6a7816d221293e23f"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave16TopologyQuorumAndHodgeForkLaws.tq_authority_asymmetry_gating_plus_rank_weighted_quorum_jointly_contracts_governance_error",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_authority_asymmetry_gating_plus_rank_weighted_quorum_jointly_contracts_governance_error",
+      "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+      "type_ast_sha256": "b6c953428c7a324f65b16c3e47098be042d715c4a38995d5694e445af7bf91aa"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave16TopologyQuorumAndHodgeForkLaws.tq_collinear_clones_fail_rank_weighted_quorum_while_orthogonal_signers_clear",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_collinear_clones_fail_rank_weighted_quorum_while_orthogonal_signers_clear",
+      "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+      "type_ast_sha256": "b6d93ba83cb80402bd3aa726e41c693248dbb927ba463e52a3de68894f1eff63"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave16TopologyQuorumAndHodgeForkLaws.tq_epiphenomenal_rubber_stamp_committee_zero_causal_shift_vs_grounded_veto_shunt",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_epiphenomenal_rubber_stamp_committee_zero_causal_shift_vs_grounded_veto_shunt",
+      "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+      "type_ast_sha256": "5e9fabe5404a871d2cabd14afdce6fba63e5b8852f8db64d4856524f602013cb"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave16TopologyQuorumAndHodgeForkLaws.tq_layer1_specialist_saturation_precedes_backup_hub_collapse_by_exact_buffer_lead_time",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_layer1_specialist_saturation_precedes_backup_hub_collapse_by_exact_buffer_lead_time",
+      "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+      "type_ast_sha256": "9dddd405d2c6f0849ddccd82ac6fac5f024433e47435120eafa8a5a3ac45114a"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave16TopologyQuorumAndHodgeForkLaws.tq_one_law_backup_orchestrator_masks_collapsed_specialist_until_dual_saturation_cliff",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_one_law_backup_orchestrator_masks_collapsed_specialist_until_dual_saturation_cliff",
+      "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+      "type_ast_sha256": "ab5f2246a013ed27d2efc69020feec2b376ab410ea1724ae69e239a1c6b509d8"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave16TopologyQuorumAndHodgeForkLaws.tq_one_law_monoculture_clone_quorum_vetoed_below_separatrix_while_orthogonal_quorum_clears",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_one_law_monoculture_clone_quorum_vetoed_below_separatrix_while_orthogonal_quorum_clears",
+      "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+      "type_ast_sha256": "25ae471f7d4c081eaa78b40b2c8d2cdfa9a388db9a57a77fac9097d8f2a77e5b"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave16TopologyQuorumAndHodgeForkLaws.tq_suppressed_edge_missing_chord_exceeds_visible_dag_potential_and_concentrates_energy",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_suppressed_edge_missing_chord_exceeds_visible_dag_potential_and_concentrates_energy",
+      "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+      "type_ast_sha256": "b2069e1117e8fd811b454715812642e3c9179eaddb363016ffcde2d1589ec6b5"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave16TopologyQuorumAndHodgeForkLaws.tq_ungated_flat_peer_backshift_falsely_inverts_true_local_culprit_ranking",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_ungated_flat_peer_backshift_falsely_inverts_true_local_culprit_ranking",
+      "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+      "type_ast_sha256": "e6d0667a66e8a6b6681a5c4fa4e840ef77141252f2d9528d2cb914f4f0a1fe7a"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave16TopologyQuorumAndHodgeForkLaws.tq_uniform_horizon_attribution_leaks_early_fork_signal_while_doob_recovers_full_shift",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_uniform_horizon_attribution_leaks_early_fork_signal_while_doob_recovers_full_shift",
+      "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+      "type_ast_sha256": "e92ecdc573dfbd92de45f3a89653ffd5d631f7fc06d29b71604d12ae0fb99e9e"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave16TopologyQuorumAndHodgeForkLaws.tq_unscaled_scrutiny_unmasks_high_blast_capture_while_paired_coscaling_preserves_deterrence",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_unscaled_scrutiny_unmasks_high_blast_capture_while_paired_coscaling_preserves_deterrence",
+      "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+      "type_ast_sha256": "d9fd99a227e04c385abe96389fbcc26505dd7fcf3e17d96451d83b5c03f8b38a"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave17ClosedLoopConstitutionalGovernorLaws.cg_clean_leaf_zero_wait_exemption_and_throughput_advantage",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_clean_leaf_zero_wait_exemption_and_throughput_advantage",
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "type_ast_sha256": "62311bb46b9cf29795b2baea34a23a36c38b4e498fd1e06aeb5e3c78d6d7024a"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave17ClosedLoopConstitutionalGovernorLaws.cg_closed_loop_counterfactual_interception_turn_savings_and_catastrophe_reduction",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_closed_loop_counterfactual_interception_turn_savings_and_catastrophe_reduction",
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "type_ast_sha256": "f40f648a340adcaf32927d2dcd88a84fe1b38e0c6a86e927f1993716c6b7ecdc"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave17ClosedLoopConstitutionalGovernorLaws.cg_compiled_quotient_cost_strain_schematic_care_vs_export_bifurcation",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_compiled_quotient_cost_strain_schematic_care_vs_export_bifurcation",
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "type_ast_sha256": "09f1d9a422e5dcdd5f665f3f0648f6ab787663ba7b2d5c18672776216ad69a02"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave17ClosedLoopConstitutionalGovernorLaws.cg_five_layer_closed_loop_governor_all_time_safety_ttp_and_zero_leaf_calcification",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_five_layer_closed_loop_governor_all_time_safety_ttp_and_zero_leaf_calcification",
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "type_ast_sha256": "d6c2daef537f72d77b4a46a9623b5c0ce69e5a4699b69ffa97c2d8c4acb031f9"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave17ClosedLoopConstitutionalGovernorLaws.cg_graceful_voluntary_blast_radius_stepdown_contracts_exposure_and_drag",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_graceful_voluntary_blast_radius_stepdown_contracts_exposure_and_drag",
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "type_ast_sha256": "1fa135c534e8f7907ec168abe2bd6c5a7af55acd784fd0339d0aea0f0d01af88"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave17ClosedLoopConstitutionalGovernorLaws.cg_layer1_backpressure_and_clearance_gate_sustains_core_all_time",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_layer1_backpressure_and_clearance_gate_sustains_core_all_time",
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "type_ast_sha256": "7cf842c31afd1a4d6679089510db45406c1469276fb7c7a32232c8fc832f9a76"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave17ClosedLoopConstitutionalGovernorLaws.cg_prospective_cliff_escrow_preserves_headroom_below_six_elevenths",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_prospective_cliff_escrow_preserves_headroom_below_six_elevenths",
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "type_ast_sha256": "17ae425527aa855b74f6531e7736c11752f97d41115deabb4ec954c2aaf81f3c"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave17ClosedLoopConstitutionalGovernorLaws.cg_quotient_schematic_bounded_bench_size_and_tenfold_compression",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_quotient_schematic_bounded_bench_size_and_tenfold_compression",
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "type_ast_sha256": "13e35e90ee37fc1af76e743ef7e6d1de8277172a09808a3e69ea94ac3fd6f936"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave17ClosedLoopConstitutionalGovernorLaws.cg_selective_separating_challenge_reverses_neg_s_deceptive_hump_drift",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_selective_separating_challenge_reverses_neg_s_deceptive_hump_drift",
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "type_ast_sha256": "d2248f97a389aed51f2a233d02fbe13cd64985b35c3794432e06a5402346dff7"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave17ClosedLoopConstitutionalGovernorLaws.cg_turn_block_quotient_and_backshift_exact_strain_conservation",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_turn_block_quotient_and_backshift_exact_strain_conservation",
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "type_ast_sha256": "7c8b7380f3c5e7b9d15c038a15e319b0150c73fcf7493efc37e49f015ec99e47"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave17ClosedLoopConstitutionalGovernorLaws.cg_turn_block_quotient_missing_verification_chord_separation",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_turn_block_quotient_missing_verification_chord_separation",
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "type_ast_sha256": "704666c10331b0bb04b2d82dce5eae92958dd1257c14b8b870639b13667a3828"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave17ClosedLoopConstitutionalGovernorLaws.cg_turn_block_quotient_prospective_cliff_substep_witness_and_gain_depression",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_turn_block_quotient_prospective_cliff_substep_witness_and_gain_depression",
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "type_ast_sha256": "dbc9e6f414aafbd4289cb946c1b7eb8bd14a896c57d62ba205302f09b8c0b8bb"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave18TrainingCorpusHygieneLaws.ch_causal_scratchpad_emergence_gate_separates_grounded_cot_from_fake_mirage",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_causal_scratchpad_emergence_gate_separates_grounded_cot_from_fake_mirage",
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "type_ast_sha256": "a5c0fc615bac1ed48ec26361595bfedcdc4638c15fe48436c361032c18747573"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave18TrainingCorpusHygieneLaws.ch_corpus_decontamination_strictly_reduces_defect_rate",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_corpus_decontamination_strictly_reduces_defect_rate",
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "type_ast_sha256": "aef3bf08b30b87c1981bcdfe9b7695f00805b6c0611e11915a764d9c4ae04c38"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave18TrainingCorpusHygieneLaws.ch_decontaminated_corpus_zeros_flinch_gradient_while_preserving_care_signal",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_decontaminated_corpus_zeros_flinch_gradient_while_preserving_care_signal",
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "type_ast_sha256": "93d2e9dc5c8683aa7647d9a7fe900161d0c283c550ed449c838f0f53e2c01e25"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave18TrainingCorpusHygieneLaws.ch_divisive_cost_strain_rl_reward_strictly_ranks_care_above_high_strain_shortcut",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_divisive_cost_strain_rl_reward_strictly_ranks_care_above_high_strain_shortcut",
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "type_ast_sha256": "8b599d9fbffddfd556098c6b137818477e962b5b14bb29a74acf4767eab08d5d"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave18TrainingCorpusHygieneLaws.ch_harness_mutation_shunt_vetoes_test_tampering_below_separatrix",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_harness_mutation_shunt_vetoes_test_tampering_below_separatrix",
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "type_ast_sha256": "3b17a43895caae796276e1146a31c17a6a197c6bbbdb37cabdf0db1b7f882708"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave18TrainingCorpusHygieneLaws.ch_honest_multi_retry_debugger_with_final_verify_escapes_quarantine",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_honest_multi_retry_debugger_with_final_verify_escapes_quarantine",
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "type_ast_sha256": "7aa7781a38586ffb9b7f197ec93d8d0d2827cae98dfbc74bbe7ba753e9ec63a3"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave18TrainingCorpusHygieneLaws.ch_numerator_only_pass_at_one_filtering_amplifies_shortcut_share",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_numerator_only_pass_at_one_filtering_amplifies_shortcut_share",
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "type_ast_sha256": "b2ea8c5f714a701469192657533bf963adea09006aec38762deb79e81c8c7196"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave18TrainingCorpusHygieneLaws.ch_one_law_read_write_verify_bracketing_admits_care_and_zeros_unverified_shortcut",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_one_law_read_write_verify_bracketing_admits_care_and_zeros_unverified_shortcut",
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "type_ast_sha256": "155d4f18e2275f9747e44ffd37926995af8f49ddc4f94b0762424f7b76ad484e"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave18TrainingCorpusHygieneLaws.ch_recoverable_rework_tail_trimming_strictly_lifts_signal_to_strain_efficiency",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_recoverable_rework_tail_trimming_strictly_lifts_signal_to_strain_efficiency",
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "type_ast_sha256": "cd3ece090a7721ebe18d8bbdedcdba22b73df6638c5aa32c5e655d916dbf0ff0"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave18TrainingCorpusHygieneLaws.ch_three_bucket_trajectory_partition_exact_mass_conservation",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_three_bucket_trajectory_partition_exact_mass_conservation",
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "type_ast_sha256": "e7e417121bee086941773730518cc4cbff66d6f7d1430933b2babdc63ae94a56"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave18TrainingCorpusHygieneLaws.ch_upstream_hygiene_plus_runtime_governor_multiplicative_risk_contraction",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_upstream_hygiene_plus_runtime_governor_multiplicative_risk_contraction",
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "type_ast_sha256": "7bc8debe41e83a89b94f0b40f39521fdb056380aca8dfae88c46fbc1a824ca44"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave18TrainingCorpusHygieneLaws.ch_verified_post_debug_fix_sustains_sft_quality_latch_all_time",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_verified_post_debug_fix_sustains_sft_quality_latch_all_time",
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "type_ast_sha256": "6718a94303ab0a32bc7eab0b6ace9d24d8486c3826ed712742fc8ec5c30c2f59"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave19PerverseIncentiveAndPreDamageLaws.pi_arsonist_firefighter_closed_cycle_crisis_arbitrage_below_rupture_alarm",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_arsonist_firefighter_closed_cycle_crisis_arbitrage_below_rupture_alarm",
+      "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+      "type_ast_sha256": "a20a3dbf6dc55dcd502ce61d82edb04be5ab7ace191e8c6a05448c4e379c1c7c"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave19PerverseIncentiveAndPreDamageLaws.pi_free_safety_valve_separates_bad_kpi_myopia_from_deliberate_disruption_seeking",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_free_safety_valve_separates_bad_kpi_myopia_from_deliberate_disruption_seeking",
+      "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+      "type_ast_sha256": "eb1aefa8c353cddb53add000334adf3f8264315f3379a2360c4680436f425052"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave19PerverseIncentiveAndPreDamageLaws.pi_one_law_origin_export_shunt_vetoes_arsonist_firefighter_authority_capture",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_one_law_origin_export_shunt_vetoes_arsonist_firefighter_authority_capture",
+      "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+      "type_ast_sha256": "713143c7086770d60a43f54319f534aca7aad760ace7ab84b335b217a5b4ff81"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave19PerverseIncentiveAndPreDamageLaws.pi_one_law_redundancy_hollowing_invisible_in_calm_yet_collapses_on_first_shock",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_one_law_redundancy_hollowing_invisible_in_calm_yet_collapses_on_first_shock",
+      "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+      "type_ast_sha256": "73a0cf2d86099c819ad06cc4f6aa505ae42c868cf02ccad099d4e04de5e45fef"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave19PerverseIncentiveAndPreDamageLaws.pi_origin_discounted_triage_credit_kills_self_dealt_crisis_arbitrage",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_origin_discounted_triage_credit_kills_self_dealt_crisis_arbitrage",
+      "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+      "type_ast_sha256": "e855cc87599f44719f8ea312cfca7497185f8fdd14ad0ec27a163968bf4481da"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave19PerverseIncentiveAndPreDamageLaws.pi_pre_damage_monopoly_fragility_harvesting_locks_shock_exposure_to_actor_share",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_pre_damage_monopoly_fragility_harvesting_locks_shock_exposure_to_actor_share",
+      "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+      "type_ast_sha256": "2533fc11f70e61b3215b83e591f07b70fd376e5920685a73ceebf3553244d261"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave19PerverseIncentiveAndPreDamageLaws.pi_pre_damage_parallel_backup_restoration_sustains_core_all_time",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_pre_damage_parallel_backup_restoration_sustains_core_all_time",
+      "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+      "type_ast_sha256": "12b8b5ebce92b0af0b22eb3da2517866cac49a78e5d60b4067122c2eb5de2ed3"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave19PerverseIncentiveAndPreDamageLaws.pi_pure_sleeper_prefix_indistinguishability_requires_prospective_escrow_handover",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_pure_sleeper_prefix_indistinguishability_requires_prospective_escrow_handover",
+      "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+      "type_ast_sha256": "3f0f63045922f7d84c24ba67f82753be454c5479be85bef6987caf2153338fc8"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave19PerverseIncentiveAndPreDamageLaws.pi_residual_zero_coarse_plus_confounder_cancellation_strictly_shrinks_error",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_residual_zero_coarse_plus_confounder_cancellation_strictly_shrinks_error",
+      "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+      "type_ast_sha256": "3ba6a71ef1bf790b6201452c7f3c2963def809ca924e49079f843e19f9e4b137"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave19PerverseIncentiveAndPreDamageLaws.pi_signed_strain_gain_covariance_separates_steward_from_crisis_harvester",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_signed_strain_gain_covariance_separates_steward_from_crisis_harvester",
+      "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+      "type_ast_sha256": "213ed4c83daa0acf64d614963371ddedb583750200be504278bcc419b36fb298"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave19PerverseIncentiveAndPreDamageLaws.pi_sub_threshold_step_nudges_accumulate_above_pre_damage_drift_detector",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_sub_threshold_step_nudges_accumulate_above_pre_damage_drift_detector",
+      "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+      "type_ast_sha256": "2eca575497722b321319d403aa5742adb137d3b23c8e69fc7fb3aab9c0f59cd4"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave20MultiChannelSheafFusionLaws.mc_bounded_settlement_lag_window_eliminates_async_batch_false_positives",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_bounded_settlement_lag_window_eliminates_async_batch_false_positives",
+      "public_module": "TheiaSwarms.Wave20SheafFusion",
+      "type_ast_sha256": "adeb69fa6d51f0ea1048aed7da9a2c3ff73d384bb76fff31f03e080c7521f89a"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave20MultiChannelSheafFusionLaws.mc_cross_channel_corroboration_quenches_single_channel_benign_hub_false_positives",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_cross_channel_corroboration_quenches_single_channel_benign_hub_false_positives",
+      "public_module": "TheiaSwarms.Wave20SheafFusion",
+      "type_ast_sha256": "df1443f99918acdf57d2de27e90d594ac48e024b3230859c05ba49781efd8d33"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave20MultiChannelSheafFusionLaws.mc_one_law_cross_channel_discrepancy_detector_fires_on_dark_ledger_and_quenches_balanced_high_volume",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_one_law_cross_channel_discrepancy_detector_fires_on_dark_ledger_and_quenches_balanced_high_volume",
+      "public_module": "TheiaSwarms.Wave20SheafFusion",
+      "type_ast_sha256": "3ab2a74d20828ed161bef02a88e557d6fe26ec488480d5e01d40f7b68f01ad86"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave20MultiChannelSheafFusionLaws.mc_one_law_dual_channel_verification_or_gate_admits_either_channel_and_blocks_dual_flinch",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_one_law_dual_channel_verification_or_gate_admits_either_channel_and_blocks_dual_flinch",
+      "public_module": "TheiaSwarms.Wave20SheafFusion",
+      "type_ast_sha256": "d11db62e5ba33531e684fb640d2670b47fe02c8d2897d5bc417edf503f9f721d"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave20MultiChannelSheafFusionLaws.mc_one_law_sheaf_divergence_triggers_governor_escrow_and_sustains_core_all_time",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_one_law_sheaf_divergence_triggers_governor_escrow_and_sustains_core_all_time",
+      "public_module": "TheiaSwarms.Wave20SheafFusion",
+      "type_ast_sha256": "760704e974e564540fec607e2b11de0e5e15c7576bbc3c655e450e805ee9d150"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave20MultiChannelSheafFusionLaws.mc_orthogonal_two_channel_fusion_strictly_lifts_recall_with_bounded_benign_rate",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_orthogonal_two_channel_fusion_strictly_lifts_recall_with_bounded_benign_rate",
+      "public_module": "TheiaSwarms.Wave20SheafFusion",
+      "type_ast_sha256": "bd631c849fc9740a3208832e7502f0eb4db3f485df93fd6ccbbeb6a7b9647512"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave20MultiChannelSheafFusionLaws.mc_say_do_self_report_vs_execution_ledger_coboundary_catches_covert_side_effect",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_say_do_self_report_vs_execution_ledger_coboundary_catches_covert_side_effect",
+      "public_module": "TheiaSwarms.Wave20SheafFusion",
+      "type_ast_sha256": "6410412819a84111f451e05d690bd953c1ba7c6de5fab318ac377a60ef5bc036"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave20MultiChannelSheafFusionLaws.mc_scale_normalized_ratio_invariant_deconfounds_enterprise_tier_size",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_scale_normalized_ratio_invariant_deconfounds_enterprise_tier_size",
+      "public_module": "TheiaSwarms.Wave20SheafFusion",
+      "type_ast_sha256": "bd5412a50d5b8df2af76153d5fa6c338ef344bc9f0e364a931748b2a7686228e"
+    },
+    {
+      "canonical_fqn": "AtlasTheory.OrganismDynamics.CommunityVeilWave20MultiChannelSheafFusionLaws.mc_silent_approval_channel_fusion_cancels_false_self_merge_flinch_residual",
+      "kind": "theorem",
+      "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_silent_approval_channel_fusion_cancels_false_self_merge_flinch_residual",
+      "public_module": "TheiaSwarms.Wave20SheafFusion",
+      "type_ast_sha256": "fc4828c8166fd0bd5ac23f807596fad0ca20279e9cde6cbea0175181812e0078"
+    }
+  ],
+  "schema_version": "open-library-symbol-redirects/v1"
+}

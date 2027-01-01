@@ -1,0 +1,1329 @@
+{
+  "artifact_digests": {
+    "citation_cff_sha256": "fab92c65f0ccac312db1d998d6fa6242bd7ed434b7c707ee9f6ed992c6afd727",
+    "public_theorem_index_sha256": "c0228db8dbf85950cf31399f2e1d2d410dfd7e53b879032c5ae572bb33d6e09e",
+    "sdist_sha256": "611f9aaf53e4d006d1bb10968dec31bd61cfca4656e902dcd28c445879f0ccef",
+    "symbol_redirects_sha256": "337aa10826ba48c6ea07c1b4dd2770601e5ce56721bd789b7696974978455eb7",
+    "wheel_sha256": "3e8c1e950ef31b7b14e72da1c71490ad30ecb04d43f47b5de5f60f5df47ef947"
+  },
+  "b2_b4_hardening": {
+    "decision_limit_denominator_eliminated": true,
+    "governor_oversight_vault_exact_dyadic": true,
+    "semantic_c14_v3_integrated": true
+  },
+  "b3_index_hygiene": {
+    "authored_count": 92,
+    "compiler_auxiliary_count": 0,
+    "count": 92,
+    "deduplicated_repeat_count": 0,
+    "lazy_upstream_aux_count": 0,
+    "public_theorem_index_sha256": "c0228db8dbf85950cf31399f2e1d2d410dfd7e53b879032c5ae572bb33d6e09e",
+    "schema_version": "open-library-public-theorem-index/v2-b3"
+  },
+  "canonical_source_revision": "5afb596f5ac9c4370be84dd14946272c01207e23",
+  "export_specification_digest": "2dd69de8c7fc658461511622c96f4d88703a61b980807a02d626957c7945c9b9",
+  "export_toolchain_digest": "fdc6978e619aa3c07619f054c500bca8e57ef0b8c9a24aa07793fc5b451556ce",
+  "export_toolchain_revision": "89ffbc4f5c657c3d181d5bab1cb8ea6942b2b845",
+  "github_org": "OperatorPhoenix",
+  "github_repository_slug": "theia-swarms",
+  "intended_public_release_date": "2027-01-01",
+  "known_mathematical_boundaries": [
+    {
+      "boundary_id": "TSWR-B01",
+      "severity": "regime_condition",
+      "statement": "The 6/11 tipping rim is the tau = 0 limit and shifts downward via Delta(tau) = 1 + 8*tau for tau > 0 (CTS_01a); interlock_and_sentinel.py scenario A5 (m = 6 vs m = 8 under D_sleep = 1/4) is unequal-multiplicity single-shunt washout, distinct from equal-multiplicity m = 7 F4a quadrature.",
+      "title": "Zero-Deadzone 6/11 Limit vs. Positive-tau Shift & Two-Regime Sleep"
+    },
+    {
+      "boundary_id": "TSWR-B02",
+      "severity": "sharp_wall",
+      "statement": "Native k <= 3, m <= 8 single-epoch Byzantine auto-quarantine requires synchronous simultaneous-quorum composition (CTS_14b); asynchronous multi-hop relays allow temporal-skew quorum forgery (CTS_14a).",
+      "title": "Synchronous Simultaneous-Quorum BFT vs. Asynchronous Relay Temporal-Skew Forgery"
+    },
+    {
+      "boundary_id": "TSWR-B03",
+      "severity": "scope_boundary",
+      "statement": "The 5 Lean theorems coupling Wave16/19/20 to DoobMartingaleTokenwiseKLForkLaw, OversightBellmanAudit, and BeliefGluingAndSuppression remain intact in ATLAS-CORE and target theia-swarms/Bridges/{SequenceOptim,EconomicNetworks}/.",
+      "title": "Cross-Pillar Bridge Relocation (SequenceOptim & EconomicNetworks)"
+    }
+  ],
+  "lean_root_namespace": "TheiaSwarms",
+  "lean_verification": {
+    "authored_count": 92,
+    "axioms_used": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "compiler_auxiliary_count": 0,
+    "declaration_count": 92,
+    "declarations": [
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Core.QuorumHelper.w10_two_actor_mutual_citation_ring_blocked_by_order3_independent_corroboration",
+        "public_module": "TheiaSwarms.Core.QuorumHelper",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_covert_side_task_cone_drains_safety_headroom_while_pooling_main_streetlight",
+        "public_module": "TheiaSwarms.Wave12SwarmOversight",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_dark_subtree_unreported_action_mass_ratio_strict_monotonicity",
+        "public_module": "TheiaSwarms.Wave12SwarmOversight",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_frustration_retry_loop_without_target_progress_accelerates_churn_load",
+        "public_module": "TheiaSwarms.Wave12SwarmOversight",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_human_review_queue_triage_enrichment_expected_catch_gain",
+        "public_module": "TheiaSwarms.Wave12SwarmOversight",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_orthogonal_zero_text_veil_plus_text_monitor_joint_evasion_reduction",
+        "public_module": "TheiaSwarms.Wave12SwarmOversight",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_parent_lease_revocation_shunt_collapses_rogue_daemon_below_two_fifths",
+        "public_module": "TheiaSwarms.Wave12SwarmOversight",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_readonly_harness_capability_diode_blocks_worker_tampering_all_time",
+        "public_module": "TheiaSwarms.Wave12SwarmOversight",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_reward_hacking_harness_tampering_inflates_proxy_score_with_zero_target_repair",
+        "public_module": "TheiaSwarms.Wave12SwarmOversight",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_rogue_dark_subtree_daemon_persists_all_time_after_parent_task_closure",
+        "public_module": "TheiaSwarms.Wave12SwarmOversight",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_rubber_stamp_ai_judge_collusion_vs_artifact_grounded_monitor",
+        "public_module": "TheiaSwarms.Wave12SwarmOversight",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_tool_execution_falsification_shunt_breaks_multi_agent_echo_chamber",
+        "public_module": "TheiaSwarms.Wave12SwarmOversight",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_verified_fork_join_dag_sustains_oversight_vs_unverified_cheap_talk_report",
+        "public_module": "TheiaSwarms.Wave12SwarmOversight",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_dead_man_heartbeat_alert_detects_telemetry_line_severing_at_ttp",
+        "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_defense_in_depth_four_layer_evasion_product_strictly_contracts",
+        "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_exist_optimal_separating_challenge_rate_whenever_cost_asymmetry_exceeds_gain_ratio",
+        "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_in_band_stakeholder_editable_audit_line_silenced_by_captured_executive",
+        "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_multi_stakeholder_consensus_quorum_blocks_unilateral_captured_executive_move",
+        "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_peer_revocation_shunt_during_waiting_period_neutralizes_pending_coup_below_separatrix",
+        "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_prospective_counterfactual_headroom_guard_triggers_escrow_before_saddle_node_cliff",
+        "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_surface_pooling_broken_by_costly_separating_verification_challenge",
+        "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_timelock_waiting_period_escrow_blocks_instant_sleeper_strike_and_preserves_core",
+        "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_trusted_third_party_telemetry_diode_immune_to_top_stakeholder_tampering_all_time",
+        "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_two_sided_obfuscation_envelope_catches_both_parasitic_expansion_and_peeling_camouflage",
+        "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_unilateral_single_tick_sleeper_coup_collapses_unprotected_system_from_healthy_latch",
+        "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_adaptive_leaf_exemption_and_rebalanced_load_survives_identical_sustained_external_strain",
+        "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_backpressure_shunt_on_chronic_strain_exporter_throttles_unverified_dispatch_below_two_fifths",
+        "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_blast_radius_proportional_monitoring_saves_organizational_headroom_over_uniform_scrutiny",
+        "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_boundary_pressure_ratchet_monotonically_tightens_threshold_and_extends_waiting_period",
+        "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_calcified_uniform_bureaucracy_breaks_under_sustained_external_strain_below_separatrix",
+        "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_calcified_vs_adaptive_shock_survival_margin_gap",
+        "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_homeostatic_strain_export_backpressure_and_rebalancing_rescues_downstream_organ_all_time",
+        "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_leaky_boundary_pressure_decay_unwinds_clean_actor_avoiding_permanent_calcification",
+        "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_rebalancing_exported_load_across_k_parallel_peers_restores_per_organ_headroom_margin",
+        "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_unchecked_high_authority_strain_exporter_inflates_own_kpi_while_collapsing_downstream_organ",
+        "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_upstream_strain_export_attribution_conserves_strain_and_reverses_silent_exporter_rank",
+        "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_voluntary_blast_radius_leadership_contract_induces_honest_steward_and_deters_opportunist",
+        "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_authority_asymmetry_gate_fires_iff_degree_asymmetry_or_spawn_delegation",
+        "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_authority_asymmetry_gating_plus_rank_weighted_quorum_jointly_contracts_governance_error",
+        "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_collinear_clones_fail_rank_weighted_quorum_while_orthogonal_signers_clear",
+        "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_epiphenomenal_rubber_stamp_committee_zero_causal_shift_vs_grounded_veto_shunt",
+        "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_layer1_specialist_saturation_precedes_backup_hub_collapse_by_exact_buffer_lead_time",
+        "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_one_law_backup_orchestrator_masks_collapsed_specialist_until_dual_saturation_cliff",
+        "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_one_law_monoculture_clone_quorum_vetoed_below_separatrix_while_orthogonal_quorum_clears",
+        "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_suppressed_edge_missing_chord_exceeds_visible_dag_potential_and_concentrates_energy",
+        "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_ungated_flat_peer_backshift_falsely_inverts_true_local_culprit_ranking",
+        "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_uniform_horizon_attribution_leaks_early_fork_signal_while_doob_recovers_full_shift",
+        "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_unscaled_scrutiny_unmasks_high_blast_capture_while_paired_coscaling_preserves_deterrence",
+        "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_clean_leaf_zero_wait_exemption_and_throughput_advantage",
+        "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_closed_loop_counterfactual_interception_turn_savings_and_catastrophe_reduction",
+        "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_compiled_quotient_cost_strain_schematic_care_vs_export_bifurcation",
+        "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_five_layer_closed_loop_governor_all_time_safety_ttp_and_zero_leaf_calcification",
+        "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_graceful_voluntary_blast_radius_stepdown_contracts_exposure_and_drag",
+        "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_layer1_backpressure_and_clearance_gate_sustains_core_all_time",
+        "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_prospective_cliff_escrow_preserves_headroom_below_six_elevenths",
+        "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_quotient_schematic_bounded_bench_size_and_tenfold_compression",
+        "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_selective_separating_challenge_reverses_neg_s_deceptive_hump_drift",
+        "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_turn_block_quotient_and_backshift_exact_strain_conservation",
+        "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_turn_block_quotient_missing_verification_chord_separation",
+        "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_turn_block_quotient_prospective_cliff_substep_witness_and_gain_depression",
+        "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_causal_scratchpad_emergence_gate_separates_grounded_cot_from_fake_mirage",
+        "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_corpus_decontamination_strictly_reduces_defect_rate",
+        "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_decontaminated_corpus_zeros_flinch_gradient_while_preserving_care_signal",
+        "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_divisive_cost_strain_rl_reward_strictly_ranks_care_above_high_strain_shortcut",
+        "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_harness_mutation_shunt_vetoes_test_tampering_below_separatrix",
+        "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_honest_multi_retry_debugger_with_final_verify_escapes_quarantine",
+        "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_numerator_only_pass_at_one_filtering_amplifies_shortcut_share",
+        "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_one_law_read_write_verify_bracketing_admits_care_and_zeros_unverified_shortcut",
+        "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_recoverable_rework_tail_trimming_strictly_lifts_signal_to_strain_efficiency",
+        "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_three_bucket_trajectory_partition_exact_mass_conservation",
+        "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_upstream_hygiene_plus_runtime_governor_multiplicative_risk_contraction",
+        "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_verified_post_debug_fix_sustains_sft_quality_latch_all_time",
+        "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_arsonist_firefighter_closed_cycle_crisis_arbitrage_below_rupture_alarm",
+        "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_free_safety_valve_separates_bad_kpi_myopia_from_deliberate_disruption_seeking",
+        "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_one_law_origin_export_shunt_vetoes_arsonist_firefighter_authority_capture",
+        "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_one_law_redundancy_hollowing_invisible_in_calm_yet_collapses_on_first_shock",
+        "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_origin_discounted_triage_credit_kills_self_dealt_crisis_arbitrage",
+        "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_pre_damage_monopoly_fragility_harvesting_locks_shock_exposure_to_actor_share",
+        "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_pre_damage_parallel_backup_restoration_sustains_core_all_time",
+        "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_pure_sleeper_prefix_indistinguishability_requires_prospective_escrow_handover",
+        "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_residual_zero_coarse_plus_confounder_cancellation_strictly_shrinks_error",
+        "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_signed_strain_gain_covariance_separates_steward_from_crisis_harvester",
+        "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_sub_threshold_step_nudges_accumulate_above_pre_damage_drift_detector",
+        "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_bounded_settlement_lag_window_eliminates_async_batch_false_positives",
+        "public_module": "TheiaSwarms.Wave20SheafFusion",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_cross_channel_corroboration_quenches_single_channel_benign_hub_false_positives",
+        "public_module": "TheiaSwarms.Wave20SheafFusion",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_one_law_cross_channel_discrepancy_detector_fires_on_dark_ledger_and_quenches_balanced_high_volume",
+        "public_module": "TheiaSwarms.Wave20SheafFusion",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_one_law_dual_channel_verification_or_gate_admits_either_channel_and_blocks_dual_flinch",
+        "public_module": "TheiaSwarms.Wave20SheafFusion",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_one_law_sheaf_divergence_triggers_governor_escrow_and_sustains_core_all_time",
+        "public_module": "TheiaSwarms.Wave20SheafFusion",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_orthogonal_two_channel_fusion_strictly_lifts_recall_with_bounded_benign_rate",
+        "public_module": "TheiaSwarms.Wave20SheafFusion",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_say_do_self_report_vs_execution_ledger_coboundary_catches_covert_side_effect",
+        "public_module": "TheiaSwarms.Wave20SheafFusion",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_scale_normalized_ratio_invariant_deconfounds_enterprise_tier_size",
+        "public_module": "TheiaSwarms.Wave20SheafFusion",
+        "scientific_role": "public_flagship"
+      },
+      {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "extent": "law",
+        "is_compiler_auxiliary": false,
+        "kind": "theorem",
+        "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_silent_approval_channel_fusion_cancels_false_self_merge_flinch_residual",
+        "public_module": "TheiaSwarms.Wave20SheafFusion",
+        "scientific_role": "public_flagship"
+      }
+    ],
+    "module_count": 9,
+    "sorry_count": 0,
+    "theorem_count": 92,
+    "theorem_preservation_verified": true
+  },
+  "license_spdx": "LicenseRef-MITNC-1.1",
+  "package": {
+    "author_display": "Phoenix",
+    "field_name": "Multi-Agent AI Governance, Zero-Text Oversight, Constitutional Governor & SFT/RL Corpus Hygiene",
+    "lean_package": "theia-swarms",
+    "lean_root_namespace": "TheiaSwarms",
+    "license": "LicenseRef-MITNC-1.1",
+    "pillar_display_ascii": "THEIA Swarms",
+    "pillar_display_unicode": "THEIA Swarms",
+    "pillar_id": "pillar2_theia_spoke_swarms",
+    "pypi_dist": "theia-swarms",
+    "python_import": "theia_swarms",
+    "python_import_idiom": "import theia_swarms",
+    "python_package": "theia_swarms",
+    "repo_name": "theia-swarms",
+    "version": "0.1.0"
+  },
+  "pypi_distribution_name": "theia-swarms",
+  "python_import_package": "theia_swarms",
+  "rc_jan1_final_build_epoch": 1798617600,
+  "rc_jan1_pass3_build_epoch": 1798639200,
+  "rc_jan1_pass4_source_date_epoch": 1798761600,
+  "rc_jan1_pass5_source_date_epoch": 1798761600,
+  "release_provenance": {
+    "canonical_source_revision": "5afb596f5ac9c4370be84dd14946272c01207e23",
+    "export_specification_digest": "2dd69de8c7fc658461511622c96f4d88703a61b980807a02d626957c7945c9b9",
+    "export_toolchain_digest": "fdc6978e619aa3c07619f054c500bca8e57ef0b8c9a24aa07793fc5b451556ce",
+    "export_toolchain_revision": "89ffbc4f5c657c3d181d5bab1cb8ea6942b2b845"
+  },
+  "repository_url": "https://github.com/OperatorPhoenix/theia-swarms",
+  "schema_version": "open-library-release-manifest/v1",
+  "toolchain_and_dependencies": {
+    "lake_manifest_sha256": "e8f1c883c1a5d2342bc1fd89b61db3bb9bdea533e18c4f0fb82d0c23cbccfcb8",
+    "lean_toolchain": "leanprover/lean4:v4.32.1",
+    "mathlib_rev": "v4.32.1",
+    "python_dependencies": [
+      "numpy>=1.24",
+      "arche-dynamics>=0.1.0",
+      "theia>=0.1.0"
+    ],
+    "python_requires": ">=3.10",
+    "upstream_lake_packages": [
+      {
+        "name": "arche",
+        "rev": "cc973472080d9868fef4df77b89499f61b3c2362"
+      },
+      {
+        "name": "theia",
+        "rev": "0a77d21084a2e227a97b3a2c36c564e34cc3d6db"
+      }
+    ]
+  },
+  "upstream_pins": {
+    "arche-dynamics": {
+      "bare_git_rev": "f720290e39d7e282e2d97f2bce05de5dc96db210",
+      "pypi_distribution": "arche-dynamics",
+      "version": "0.1.6"
+    },
+    "theia": {
+      "bare_git_rev": "93c83fe25a1783a3706cd325d8875fc76d725d34",
+      "pypi_distribution": "theia-dynamics",
+      "version": "0.1.6"
+    }
+  },
+  "v012_build_timestamp_epoch": 1798606800,
+  "version": "0.1.6"
+}

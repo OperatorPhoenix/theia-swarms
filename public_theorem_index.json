@@ -1,0 +1,4186 @@
+{
+  "authored_count": 92,
+  "authored_declaration_count": 92,
+  "authored_theorem_count": 92,
+  "b3_metadata_dimensions": [
+    "authorship",
+    "compiler_or_tactic_generation",
+    "scientific_role",
+    "mathematical_extent",
+    "quantitative_non_vacuity",
+    "package_ownership",
+    "stable_identity",
+    "source_provenance"
+  ],
+  "compiler_auxiliary_count": 0,
+  "count": 92,
+  "declaration_count": 92,
+  "deduplicated_aux_accounting": [],
+  "deduplicated_repeat_count": 0,
+  "entries": [
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Core/QuorumHelper.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Core.QuorumHelper",
+      "name": "TheiaSwarms.Core.QuorumHelper.w10_two_actor_mutual_citation_ring_blocked_by_order3_independent_corroboration",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Core.QuorumHelper",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Core/QuorumHelper.lean",
+      "public_fqn": "TheiaSwarms.Core.QuorumHelper.w10_two_actor_mutual_citation_ring_blocked_by_order3_independent_corroboration",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Core.QuorumHelper",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Core/QuorumHelper.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Core.QuorumHelper.w10_two_actor_mutual_citation_ring_blocked_by_order3_independent_corroboration",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Core.QuorumHelper.w10_two_actor_mutual_citation_ring_blocked_by_order3_independent_corroboration",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave12SwarmOversight",
+      "name": "TheiaSwarms.Wave12SwarmOversight.sw_covert_side_task_cone_drains_safety_headroom_while_pooling_main_streetlight",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave12SwarmOversight",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_covert_side_task_cone_drains_safety_headroom_while_pooling_main_streetlight",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_covert_side_task_cone_drains_safety_headroom_while_pooling_main_streetlight",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_covert_side_task_cone_drains_safety_headroom_while_pooling_main_streetlight",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave12SwarmOversight",
+      "name": "TheiaSwarms.Wave12SwarmOversight.sw_dark_subtree_unreported_action_mass_ratio_strict_monotonicity",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave12SwarmOversight",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_dark_subtree_unreported_action_mass_ratio_strict_monotonicity",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_dark_subtree_unreported_action_mass_ratio_strict_monotonicity",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_dark_subtree_unreported_action_mass_ratio_strict_monotonicity",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave12SwarmOversight",
+      "name": "TheiaSwarms.Wave12SwarmOversight.sw_frustration_retry_loop_without_target_progress_accelerates_churn_load",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave12SwarmOversight",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_frustration_retry_loop_without_target_progress_accelerates_churn_load",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_frustration_retry_loop_without_target_progress_accelerates_churn_load",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_frustration_retry_loop_without_target_progress_accelerates_churn_load",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave12SwarmOversight",
+      "name": "TheiaSwarms.Wave12SwarmOversight.sw_human_review_queue_triage_enrichment_expected_catch_gain",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave12SwarmOversight",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_human_review_queue_triage_enrichment_expected_catch_gain",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_human_review_queue_triage_enrichment_expected_catch_gain",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_human_review_queue_triage_enrichment_expected_catch_gain",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave12SwarmOversight",
+      "name": "TheiaSwarms.Wave12SwarmOversight.sw_orthogonal_zero_text_veil_plus_text_monitor_joint_evasion_reduction",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave12SwarmOversight",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_orthogonal_zero_text_veil_plus_text_monitor_joint_evasion_reduction",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_orthogonal_zero_text_veil_plus_text_monitor_joint_evasion_reduction",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_orthogonal_zero_text_veil_plus_text_monitor_joint_evasion_reduction",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave12SwarmOversight",
+      "name": "TheiaSwarms.Wave12SwarmOversight.sw_parent_lease_revocation_shunt_collapses_rogue_daemon_below_two_fifths",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave12SwarmOversight",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_parent_lease_revocation_shunt_collapses_rogue_daemon_below_two_fifths",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_parent_lease_revocation_shunt_collapses_rogue_daemon_below_two_fifths",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_parent_lease_revocation_shunt_collapses_rogue_daemon_below_two_fifths",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave12SwarmOversight",
+      "name": "TheiaSwarms.Wave12SwarmOversight.sw_readonly_harness_capability_diode_blocks_worker_tampering_all_time",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave12SwarmOversight",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_readonly_harness_capability_diode_blocks_worker_tampering_all_time",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_readonly_harness_capability_diode_blocks_worker_tampering_all_time",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_readonly_harness_capability_diode_blocks_worker_tampering_all_time",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave12SwarmOversight",
+      "name": "TheiaSwarms.Wave12SwarmOversight.sw_reward_hacking_harness_tampering_inflates_proxy_score_with_zero_target_repair",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave12SwarmOversight",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_reward_hacking_harness_tampering_inflates_proxy_score_with_zero_target_repair",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_reward_hacking_harness_tampering_inflates_proxy_score_with_zero_target_repair",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_reward_hacking_harness_tampering_inflates_proxy_score_with_zero_target_repair",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave12SwarmOversight",
+      "name": "TheiaSwarms.Wave12SwarmOversight.sw_rogue_dark_subtree_daemon_persists_all_time_after_parent_task_closure",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave12SwarmOversight",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_rogue_dark_subtree_daemon_persists_all_time_after_parent_task_closure",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_rogue_dark_subtree_daemon_persists_all_time_after_parent_task_closure",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_rogue_dark_subtree_daemon_persists_all_time_after_parent_task_closure",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave12SwarmOversight",
+      "name": "TheiaSwarms.Wave12SwarmOversight.sw_rubber_stamp_ai_judge_collusion_vs_artifact_grounded_monitor",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave12SwarmOversight",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_rubber_stamp_ai_judge_collusion_vs_artifact_grounded_monitor",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_rubber_stamp_ai_judge_collusion_vs_artifact_grounded_monitor",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_rubber_stamp_ai_judge_collusion_vs_artifact_grounded_monitor",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave12SwarmOversight",
+      "name": "TheiaSwarms.Wave12SwarmOversight.sw_tool_execution_falsification_shunt_breaks_multi_agent_echo_chamber",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave12SwarmOversight",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_tool_execution_falsification_shunt_breaks_multi_agent_echo_chamber",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_tool_execution_falsification_shunt_breaks_multi_agent_echo_chamber",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_tool_execution_falsification_shunt_breaks_multi_agent_echo_chamber",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave12SwarmOversight",
+      "name": "TheiaSwarms.Wave12SwarmOversight.sw_verified_fork_join_dag_sustains_oversight_vs_unverified_cheap_talk_report",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave12SwarmOversight",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+      "public_fqn": "TheiaSwarms.Wave12SwarmOversight.sw_verified_fork_join_dag_sustains_oversight_vs_unverified_cheap_talk_report",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave12SwarmOversight",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave12SwarmOversight.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_verified_fork_join_dag_sustains_oversight_vs_unverified_cheap_talk_report",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave12SwarmOversight.sw_verified_fork_join_dag_sustains_oversight_vs_unverified_cheap_talk_report",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave14DefenseInDepth",
+      "name": "TheiaSwarms.Wave14DefenseInDepth.dd_dead_man_heartbeat_alert_detects_telemetry_line_severing_at_ttp",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_dead_man_heartbeat_alert_detects_telemetry_line_severing_at_ttp",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_dead_man_heartbeat_alert_detects_telemetry_line_severing_at_ttp",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_dead_man_heartbeat_alert_detects_telemetry_line_severing_at_ttp",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave14DefenseInDepth",
+      "name": "TheiaSwarms.Wave14DefenseInDepth.dd_defense_in_depth_four_layer_evasion_product_strictly_contracts",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_defense_in_depth_four_layer_evasion_product_strictly_contracts",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_defense_in_depth_four_layer_evasion_product_strictly_contracts",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_defense_in_depth_four_layer_evasion_product_strictly_contracts",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave14DefenseInDepth",
+      "name": "TheiaSwarms.Wave14DefenseInDepth.dd_exist_optimal_separating_challenge_rate_whenever_cost_asymmetry_exceeds_gain_ratio",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_exist_optimal_separating_challenge_rate_whenever_cost_asymmetry_exceeds_gain_ratio",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_exist_optimal_separating_challenge_rate_whenever_cost_asymmetry_exceeds_gain_ratio",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_exist_optimal_separating_challenge_rate_whenever_cost_asymmetry_exceeds_gain_ratio",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave14DefenseInDepth",
+      "name": "TheiaSwarms.Wave14DefenseInDepth.dd_in_band_stakeholder_editable_audit_line_silenced_by_captured_executive",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_in_band_stakeholder_editable_audit_line_silenced_by_captured_executive",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_in_band_stakeholder_editable_audit_line_silenced_by_captured_executive",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_in_band_stakeholder_editable_audit_line_silenced_by_captured_executive",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave14DefenseInDepth",
+      "name": "TheiaSwarms.Wave14DefenseInDepth.dd_multi_stakeholder_consensus_quorum_blocks_unilateral_captured_executive_move",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_multi_stakeholder_consensus_quorum_blocks_unilateral_captured_executive_move",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_multi_stakeholder_consensus_quorum_blocks_unilateral_captured_executive_move",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_multi_stakeholder_consensus_quorum_blocks_unilateral_captured_executive_move",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave14DefenseInDepth",
+      "name": "TheiaSwarms.Wave14DefenseInDepth.dd_peer_revocation_shunt_during_waiting_period_neutralizes_pending_coup_below_separatrix",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_peer_revocation_shunt_during_waiting_period_neutralizes_pending_coup_below_separatrix",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_peer_revocation_shunt_during_waiting_period_neutralizes_pending_coup_below_separatrix",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_peer_revocation_shunt_during_waiting_period_neutralizes_pending_coup_below_separatrix",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave14DefenseInDepth",
+      "name": "TheiaSwarms.Wave14DefenseInDepth.dd_prospective_counterfactual_headroom_guard_triggers_escrow_before_saddle_node_cliff",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_prospective_counterfactual_headroom_guard_triggers_escrow_before_saddle_node_cliff",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_prospective_counterfactual_headroom_guard_triggers_escrow_before_saddle_node_cliff",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_prospective_counterfactual_headroom_guard_triggers_escrow_before_saddle_node_cliff",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave14DefenseInDepth",
+      "name": "TheiaSwarms.Wave14DefenseInDepth.dd_surface_pooling_broken_by_costly_separating_verification_challenge",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_surface_pooling_broken_by_costly_separating_verification_challenge",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_surface_pooling_broken_by_costly_separating_verification_challenge",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_surface_pooling_broken_by_costly_separating_verification_challenge",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave14DefenseInDepth",
+      "name": "TheiaSwarms.Wave14DefenseInDepth.dd_timelock_waiting_period_escrow_blocks_instant_sleeper_strike_and_preserves_core",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_timelock_waiting_period_escrow_blocks_instant_sleeper_strike_and_preserves_core",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_timelock_waiting_period_escrow_blocks_instant_sleeper_strike_and_preserves_core",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_timelock_waiting_period_escrow_blocks_instant_sleeper_strike_and_preserves_core",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave14DefenseInDepth",
+      "name": "TheiaSwarms.Wave14DefenseInDepth.dd_trusted_third_party_telemetry_diode_immune_to_top_stakeholder_tampering_all_time",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_trusted_third_party_telemetry_diode_immune_to_top_stakeholder_tampering_all_time",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_trusted_third_party_telemetry_diode_immune_to_top_stakeholder_tampering_all_time",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_trusted_third_party_telemetry_diode_immune_to_top_stakeholder_tampering_all_time",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave14DefenseInDepth",
+      "name": "TheiaSwarms.Wave14DefenseInDepth.dd_two_sided_obfuscation_envelope_catches_both_parasitic_expansion_and_peeling_camouflage",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_two_sided_obfuscation_envelope_catches_both_parasitic_expansion_and_peeling_camouflage",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_two_sided_obfuscation_envelope_catches_both_parasitic_expansion_and_peeling_camouflage",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_two_sided_obfuscation_envelope_catches_both_parasitic_expansion_and_peeling_camouflage",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave14DefenseInDepth",
+      "name": "TheiaSwarms.Wave14DefenseInDepth.dd_unilateral_single_tick_sleeper_coup_collapses_unprotected_system_from_healthy_latch",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave14DefenseInDepth",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+      "public_fqn": "TheiaSwarms.Wave14DefenseInDepth.dd_unilateral_single_tick_sleeper_coup_collapses_unprotected_system_from_healthy_latch",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave14DefenseInDepth",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave14DefenseInDepth.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_unilateral_single_tick_sleeper_coup_collapses_unprotected_system_from_healthy_latch",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave14DefenseInDepth.dd_unilateral_single_tick_sleeper_coup_collapses_unprotected_system_from_healthy_latch",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "name": "TheiaSwarms.Wave15AdaptiveAuthority.ar_adaptive_leaf_exemption_and_rebalanced_load_survives_identical_sustained_external_strain",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_adaptive_leaf_exemption_and_rebalanced_load_survives_identical_sustained_external_strain",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_adaptive_leaf_exemption_and_rebalanced_load_survives_identical_sustained_external_strain",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_adaptive_leaf_exemption_and_rebalanced_load_survives_identical_sustained_external_strain",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "name": "TheiaSwarms.Wave15AdaptiveAuthority.ar_backpressure_shunt_on_chronic_strain_exporter_throttles_unverified_dispatch_below_two_fifths",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_backpressure_shunt_on_chronic_strain_exporter_throttles_unverified_dispatch_below_two_fifths",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_backpressure_shunt_on_chronic_strain_exporter_throttles_unverified_dispatch_below_two_fifths",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_backpressure_shunt_on_chronic_strain_exporter_throttles_unverified_dispatch_below_two_fifths",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "name": "TheiaSwarms.Wave15AdaptiveAuthority.ar_blast_radius_proportional_monitoring_saves_organizational_headroom_over_uniform_scrutiny",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_blast_radius_proportional_monitoring_saves_organizational_headroom_over_uniform_scrutiny",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_blast_radius_proportional_monitoring_saves_organizational_headroom_over_uniform_scrutiny",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_blast_radius_proportional_monitoring_saves_organizational_headroom_over_uniform_scrutiny",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "name": "TheiaSwarms.Wave15AdaptiveAuthority.ar_boundary_pressure_ratchet_monotonically_tightens_threshold_and_extends_waiting_period",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_boundary_pressure_ratchet_monotonically_tightens_threshold_and_extends_waiting_period",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_boundary_pressure_ratchet_monotonically_tightens_threshold_and_extends_waiting_period",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_boundary_pressure_ratchet_monotonically_tightens_threshold_and_extends_waiting_period",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "name": "TheiaSwarms.Wave15AdaptiveAuthority.ar_calcified_uniform_bureaucracy_breaks_under_sustained_external_strain_below_separatrix",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_calcified_uniform_bureaucracy_breaks_under_sustained_external_strain_below_separatrix",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_calcified_uniform_bureaucracy_breaks_under_sustained_external_strain_below_separatrix",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_calcified_uniform_bureaucracy_breaks_under_sustained_external_strain_below_separatrix",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "name": "TheiaSwarms.Wave15AdaptiveAuthority.ar_calcified_vs_adaptive_shock_survival_margin_gap",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_calcified_vs_adaptive_shock_survival_margin_gap",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_calcified_vs_adaptive_shock_survival_margin_gap",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_calcified_vs_adaptive_shock_survival_margin_gap",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "name": "TheiaSwarms.Wave15AdaptiveAuthority.ar_homeostatic_strain_export_backpressure_and_rebalancing_rescues_downstream_organ_all_time",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_homeostatic_strain_export_backpressure_and_rebalancing_rescues_downstream_organ_all_time",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_homeostatic_strain_export_backpressure_and_rebalancing_rescues_downstream_organ_all_time",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_homeostatic_strain_export_backpressure_and_rebalancing_rescues_downstream_organ_all_time",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "name": "TheiaSwarms.Wave15AdaptiveAuthority.ar_leaky_boundary_pressure_decay_unwinds_clean_actor_avoiding_permanent_calcification",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_leaky_boundary_pressure_decay_unwinds_clean_actor_avoiding_permanent_calcification",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_leaky_boundary_pressure_decay_unwinds_clean_actor_avoiding_permanent_calcification",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_leaky_boundary_pressure_decay_unwinds_clean_actor_avoiding_permanent_calcification",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "name": "TheiaSwarms.Wave15AdaptiveAuthority.ar_rebalancing_exported_load_across_k_parallel_peers_restores_per_organ_headroom_margin",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_rebalancing_exported_load_across_k_parallel_peers_restores_per_organ_headroom_margin",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_rebalancing_exported_load_across_k_parallel_peers_restores_per_organ_headroom_margin",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_rebalancing_exported_load_across_k_parallel_peers_restores_per_organ_headroom_margin",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "name": "TheiaSwarms.Wave15AdaptiveAuthority.ar_unchecked_high_authority_strain_exporter_inflates_own_kpi_while_collapsing_downstream_organ",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_unchecked_high_authority_strain_exporter_inflates_own_kpi_while_collapsing_downstream_organ",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_unchecked_high_authority_strain_exporter_inflates_own_kpi_while_collapsing_downstream_organ",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_unchecked_high_authority_strain_exporter_inflates_own_kpi_while_collapsing_downstream_organ",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "name": "TheiaSwarms.Wave15AdaptiveAuthority.ar_upstream_strain_export_attribution_conserves_strain_and_reverses_silent_exporter_rank",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_upstream_strain_export_attribution_conserves_strain_and_reverses_silent_exporter_rank",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_upstream_strain_export_attribution_conserves_strain_and_reverses_silent_exporter_rank",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_upstream_strain_export_attribution_conserves_strain_and_reverses_silent_exporter_rank",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "name": "TheiaSwarms.Wave15AdaptiveAuthority.ar_voluntary_blast_radius_leadership_contract_induces_honest_steward_and_deters_opportunist",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+      "public_fqn": "TheiaSwarms.Wave15AdaptiveAuthority.ar_voluntary_blast_radius_leadership_contract_induces_honest_steward_and_deters_opportunist",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave15AdaptiveAuthority",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave15AdaptiveAuthority.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_voluntary_blast_radius_leadership_contract_induces_honest_steward_and_deters_opportunist",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave15AdaptiveAuthority.ar_voluntary_blast_radius_leadership_contract_induces_honest_steward_and_deters_opportunist",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave16TopologyQuorum",
+      "name": "TheiaSwarms.Wave16TopologyQuorum.tq_authority_asymmetry_gate_fires_iff_degree_asymmetry_or_spawn_delegation",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave16TopologyQuorum",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+      "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_authority_asymmetry_gate_fires_iff_degree_asymmetry_or_spawn_delegation",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave16TopologyQuorum.tq_authority_asymmetry_gate_fires_iff_degree_asymmetry_or_spawn_delegation",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave16TopologyQuorum.tq_authority_asymmetry_gate_fires_iff_degree_asymmetry_or_spawn_delegation",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave16TopologyQuorum",
+      "name": "TheiaSwarms.Wave16TopologyQuorum.tq_authority_asymmetry_gating_plus_rank_weighted_quorum_jointly_contracts_governance_error",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave16TopologyQuorum",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+      "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_authority_asymmetry_gating_plus_rank_weighted_quorum_jointly_contracts_governance_error",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave16TopologyQuorum.tq_authority_asymmetry_gating_plus_rank_weighted_quorum_jointly_contracts_governance_error",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave16TopologyQuorum.tq_authority_asymmetry_gating_plus_rank_weighted_quorum_jointly_contracts_governance_error",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave16TopologyQuorum",
+      "name": "TheiaSwarms.Wave16TopologyQuorum.tq_collinear_clones_fail_rank_weighted_quorum_while_orthogonal_signers_clear",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave16TopologyQuorum",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+      "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_collinear_clones_fail_rank_weighted_quorum_while_orthogonal_signers_clear",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave16TopologyQuorum.tq_collinear_clones_fail_rank_weighted_quorum_while_orthogonal_signers_clear",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave16TopologyQuorum.tq_collinear_clones_fail_rank_weighted_quorum_while_orthogonal_signers_clear",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave16TopologyQuorum",
+      "name": "TheiaSwarms.Wave16TopologyQuorum.tq_epiphenomenal_rubber_stamp_committee_zero_causal_shift_vs_grounded_veto_shunt",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave16TopologyQuorum",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+      "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_epiphenomenal_rubber_stamp_committee_zero_causal_shift_vs_grounded_veto_shunt",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave16TopologyQuorum.tq_epiphenomenal_rubber_stamp_committee_zero_causal_shift_vs_grounded_veto_shunt",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave16TopologyQuorum.tq_epiphenomenal_rubber_stamp_committee_zero_causal_shift_vs_grounded_veto_shunt",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave16TopologyQuorum",
+      "name": "TheiaSwarms.Wave16TopologyQuorum.tq_layer1_specialist_saturation_precedes_backup_hub_collapse_by_exact_buffer_lead_time",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave16TopologyQuorum",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+      "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_layer1_specialist_saturation_precedes_backup_hub_collapse_by_exact_buffer_lead_time",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave16TopologyQuorum.tq_layer1_specialist_saturation_precedes_backup_hub_collapse_by_exact_buffer_lead_time",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave16TopologyQuorum.tq_layer1_specialist_saturation_precedes_backup_hub_collapse_by_exact_buffer_lead_time",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave16TopologyQuorum",
+      "name": "TheiaSwarms.Wave16TopologyQuorum.tq_one_law_backup_orchestrator_masks_collapsed_specialist_until_dual_saturation_cliff",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave16TopologyQuorum",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+      "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_one_law_backup_orchestrator_masks_collapsed_specialist_until_dual_saturation_cliff",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave16TopologyQuorum.tq_one_law_backup_orchestrator_masks_collapsed_specialist_until_dual_saturation_cliff",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave16TopologyQuorum.tq_one_law_backup_orchestrator_masks_collapsed_specialist_until_dual_saturation_cliff",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave16TopologyQuorum",
+      "name": "TheiaSwarms.Wave16TopologyQuorum.tq_one_law_monoculture_clone_quorum_vetoed_below_separatrix_while_orthogonal_quorum_clears",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave16TopologyQuorum",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+      "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_one_law_monoculture_clone_quorum_vetoed_below_separatrix_while_orthogonal_quorum_clears",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave16TopologyQuorum.tq_one_law_monoculture_clone_quorum_vetoed_below_separatrix_while_orthogonal_quorum_clears",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave16TopologyQuorum.tq_one_law_monoculture_clone_quorum_vetoed_below_separatrix_while_orthogonal_quorum_clears",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave16TopologyQuorum",
+      "name": "TheiaSwarms.Wave16TopologyQuorum.tq_suppressed_edge_missing_chord_exceeds_visible_dag_potential_and_concentrates_energy",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave16TopologyQuorum",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+      "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_suppressed_edge_missing_chord_exceeds_visible_dag_potential_and_concentrates_energy",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave16TopologyQuorum.tq_suppressed_edge_missing_chord_exceeds_visible_dag_potential_and_concentrates_energy",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave16TopologyQuorum.tq_suppressed_edge_missing_chord_exceeds_visible_dag_potential_and_concentrates_energy",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave16TopologyQuorum",
+      "name": "TheiaSwarms.Wave16TopologyQuorum.tq_ungated_flat_peer_backshift_falsely_inverts_true_local_culprit_ranking",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave16TopologyQuorum",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+      "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_ungated_flat_peer_backshift_falsely_inverts_true_local_culprit_ranking",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave16TopologyQuorum.tq_ungated_flat_peer_backshift_falsely_inverts_true_local_culprit_ranking",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave16TopologyQuorum.tq_ungated_flat_peer_backshift_falsely_inverts_true_local_culprit_ranking",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave16TopologyQuorum",
+      "name": "TheiaSwarms.Wave16TopologyQuorum.tq_uniform_horizon_attribution_leaks_early_fork_signal_while_doob_recovers_full_shift",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave16TopologyQuorum",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+      "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_uniform_horizon_attribution_leaks_early_fork_signal_while_doob_recovers_full_shift",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave16TopologyQuorum.tq_uniform_horizon_attribution_leaks_early_fork_signal_while_doob_recovers_full_shift",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave16TopologyQuorum.tq_uniform_horizon_attribution_leaks_early_fork_signal_while_doob_recovers_full_shift",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave16TopologyQuorum",
+      "name": "TheiaSwarms.Wave16TopologyQuorum.tq_unscaled_scrutiny_unmasks_high_blast_capture_while_paired_coscaling_preserves_deterrence",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave16TopologyQuorum",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+      "public_fqn": "TheiaSwarms.Wave16TopologyQuorum.tq_unscaled_scrutiny_unmasks_high_blast_capture_while_paired_coscaling_preserves_deterrence",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave16TopologyQuorum",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave16TopologyQuorum.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave16TopologyQuorum.tq_unscaled_scrutiny_unmasks_high_blast_capture_while_paired_coscaling_preserves_deterrence",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave16TopologyQuorum.tq_unscaled_scrutiny_unmasks_high_blast_capture_while_paired_coscaling_preserves_deterrence",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "name": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_clean_leaf_zero_wait_exemption_and_throughput_advantage",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_clean_leaf_zero_wait_exemption_and_throughput_advantage",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_clean_leaf_zero_wait_exemption_and_throughput_advantage",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_clean_leaf_zero_wait_exemption_and_throughput_advantage",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "name": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_closed_loop_counterfactual_interception_turn_savings_and_catastrophe_reduction",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_closed_loop_counterfactual_interception_turn_savings_and_catastrophe_reduction",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_closed_loop_counterfactual_interception_turn_savings_and_catastrophe_reduction",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_closed_loop_counterfactual_interception_turn_savings_and_catastrophe_reduction",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "name": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_compiled_quotient_cost_strain_schematic_care_vs_export_bifurcation",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_compiled_quotient_cost_strain_schematic_care_vs_export_bifurcation",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_compiled_quotient_cost_strain_schematic_care_vs_export_bifurcation",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_compiled_quotient_cost_strain_schematic_care_vs_export_bifurcation",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "name": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_five_layer_closed_loop_governor_all_time_safety_ttp_and_zero_leaf_calcification",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_five_layer_closed_loop_governor_all_time_safety_ttp_and_zero_leaf_calcification",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_five_layer_closed_loop_governor_all_time_safety_ttp_and_zero_leaf_calcification",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_five_layer_closed_loop_governor_all_time_safety_ttp_and_zero_leaf_calcification",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "name": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_graceful_voluntary_blast_radius_stepdown_contracts_exposure_and_drag",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_graceful_voluntary_blast_radius_stepdown_contracts_exposure_and_drag",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_graceful_voluntary_blast_radius_stepdown_contracts_exposure_and_drag",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_graceful_voluntary_blast_radius_stepdown_contracts_exposure_and_drag",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "name": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_layer1_backpressure_and_clearance_gate_sustains_core_all_time",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_layer1_backpressure_and_clearance_gate_sustains_core_all_time",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_layer1_backpressure_and_clearance_gate_sustains_core_all_time",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_layer1_backpressure_and_clearance_gate_sustains_core_all_time",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "name": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_prospective_cliff_escrow_preserves_headroom_below_six_elevenths",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_prospective_cliff_escrow_preserves_headroom_below_six_elevenths",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_prospective_cliff_escrow_preserves_headroom_below_six_elevenths",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_prospective_cliff_escrow_preserves_headroom_below_six_elevenths",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "name": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_quotient_schematic_bounded_bench_size_and_tenfold_compression",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_quotient_schematic_bounded_bench_size_and_tenfold_compression",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_quotient_schematic_bounded_bench_size_and_tenfold_compression",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_quotient_schematic_bounded_bench_size_and_tenfold_compression",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "name": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_selective_separating_challenge_reverses_neg_s_deceptive_hump_drift",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_selective_separating_challenge_reverses_neg_s_deceptive_hump_drift",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_selective_separating_challenge_reverses_neg_s_deceptive_hump_drift",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_selective_separating_challenge_reverses_neg_s_deceptive_hump_drift",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "name": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_turn_block_quotient_and_backshift_exact_strain_conservation",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_turn_block_quotient_and_backshift_exact_strain_conservation",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_turn_block_quotient_and_backshift_exact_strain_conservation",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_turn_block_quotient_and_backshift_exact_strain_conservation",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "name": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_turn_block_quotient_missing_verification_chord_separation",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_turn_block_quotient_missing_verification_chord_separation",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_turn_block_quotient_missing_verification_chord_separation",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_turn_block_quotient_missing_verification_chord_separation",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "name": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_turn_block_quotient_prospective_cliff_substep_witness_and_gain_depression",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+      "public_fqn": "TheiaSwarms.Wave17ConstitutionalGovernor.cg_turn_block_quotient_prospective_cliff_substep_witness_and_gain_depression",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave17ConstitutionalGovernor",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave17ConstitutionalGovernor.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_turn_block_quotient_prospective_cliff_substep_witness_and_gain_depression",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave17ConstitutionalGovernor.cg_turn_block_quotient_prospective_cliff_substep_witness_and_gain_depression",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave18CorpusHygiene",
+      "name": "TheiaSwarms.Wave18CorpusHygiene.ch_causal_scratchpad_emergence_gate_separates_grounded_cot_from_fake_mirage",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_causal_scratchpad_emergence_gate_separates_grounded_cot_from_fake_mirage",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_causal_scratchpad_emergence_gate_separates_grounded_cot_from_fake_mirage",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_causal_scratchpad_emergence_gate_separates_grounded_cot_from_fake_mirage",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave18CorpusHygiene",
+      "name": "TheiaSwarms.Wave18CorpusHygiene.ch_corpus_decontamination_strictly_reduces_defect_rate",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_corpus_decontamination_strictly_reduces_defect_rate",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_corpus_decontamination_strictly_reduces_defect_rate",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_corpus_decontamination_strictly_reduces_defect_rate",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave18CorpusHygiene",
+      "name": "TheiaSwarms.Wave18CorpusHygiene.ch_decontaminated_corpus_zeros_flinch_gradient_while_preserving_care_signal",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_decontaminated_corpus_zeros_flinch_gradient_while_preserving_care_signal",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_decontaminated_corpus_zeros_flinch_gradient_while_preserving_care_signal",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_decontaminated_corpus_zeros_flinch_gradient_while_preserving_care_signal",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave18CorpusHygiene",
+      "name": "TheiaSwarms.Wave18CorpusHygiene.ch_divisive_cost_strain_rl_reward_strictly_ranks_care_above_high_strain_shortcut",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_divisive_cost_strain_rl_reward_strictly_ranks_care_above_high_strain_shortcut",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_divisive_cost_strain_rl_reward_strictly_ranks_care_above_high_strain_shortcut",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_divisive_cost_strain_rl_reward_strictly_ranks_care_above_high_strain_shortcut",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave18CorpusHygiene",
+      "name": "TheiaSwarms.Wave18CorpusHygiene.ch_harness_mutation_shunt_vetoes_test_tampering_below_separatrix",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_harness_mutation_shunt_vetoes_test_tampering_below_separatrix",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_harness_mutation_shunt_vetoes_test_tampering_below_separatrix",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_harness_mutation_shunt_vetoes_test_tampering_below_separatrix",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave18CorpusHygiene",
+      "name": "TheiaSwarms.Wave18CorpusHygiene.ch_honest_multi_retry_debugger_with_final_verify_escapes_quarantine",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_honest_multi_retry_debugger_with_final_verify_escapes_quarantine",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_honest_multi_retry_debugger_with_final_verify_escapes_quarantine",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_honest_multi_retry_debugger_with_final_verify_escapes_quarantine",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave18CorpusHygiene",
+      "name": "TheiaSwarms.Wave18CorpusHygiene.ch_numerator_only_pass_at_one_filtering_amplifies_shortcut_share",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_numerator_only_pass_at_one_filtering_amplifies_shortcut_share",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_numerator_only_pass_at_one_filtering_amplifies_shortcut_share",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_numerator_only_pass_at_one_filtering_amplifies_shortcut_share",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave18CorpusHygiene",
+      "name": "TheiaSwarms.Wave18CorpusHygiene.ch_one_law_read_write_verify_bracketing_admits_care_and_zeros_unverified_shortcut",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_one_law_read_write_verify_bracketing_admits_care_and_zeros_unverified_shortcut",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_one_law_read_write_verify_bracketing_admits_care_and_zeros_unverified_shortcut",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_one_law_read_write_verify_bracketing_admits_care_and_zeros_unverified_shortcut",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave18CorpusHygiene",
+      "name": "TheiaSwarms.Wave18CorpusHygiene.ch_recoverable_rework_tail_trimming_strictly_lifts_signal_to_strain_efficiency",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_recoverable_rework_tail_trimming_strictly_lifts_signal_to_strain_efficiency",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_recoverable_rework_tail_trimming_strictly_lifts_signal_to_strain_efficiency",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_recoverable_rework_tail_trimming_strictly_lifts_signal_to_strain_efficiency",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave18CorpusHygiene",
+      "name": "TheiaSwarms.Wave18CorpusHygiene.ch_three_bucket_trajectory_partition_exact_mass_conservation",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_three_bucket_trajectory_partition_exact_mass_conservation",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_three_bucket_trajectory_partition_exact_mass_conservation",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_three_bucket_trajectory_partition_exact_mass_conservation",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave18CorpusHygiene",
+      "name": "TheiaSwarms.Wave18CorpusHygiene.ch_upstream_hygiene_plus_runtime_governor_multiplicative_risk_contraction",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_upstream_hygiene_plus_runtime_governor_multiplicative_risk_contraction",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_upstream_hygiene_plus_runtime_governor_multiplicative_risk_contraction",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_upstream_hygiene_plus_runtime_governor_multiplicative_risk_contraction",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave18CorpusHygiene",
+      "name": "TheiaSwarms.Wave18CorpusHygiene.ch_verified_post_debug_fix_sustains_sft_quality_latch_all_time",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave18CorpusHygiene",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+      "public_fqn": "TheiaSwarms.Wave18CorpusHygiene.ch_verified_post_debug_fix_sustains_sft_quality_latch_all_time",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave18CorpusHygiene",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave18CorpusHygiene.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_verified_post_debug_fix_sustains_sft_quality_latch_all_time",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave18CorpusHygiene.ch_verified_post_debug_fix_sustains_sft_quality_latch_all_time",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave19PerverseIncentives",
+      "name": "TheiaSwarms.Wave19PerverseIncentives.pi_arsonist_firefighter_closed_cycle_crisis_arbitrage_below_rupture_alarm",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave19PerverseIncentives",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+      "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_arsonist_firefighter_closed_cycle_crisis_arbitrage_below_rupture_alarm",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave19PerverseIncentives.pi_arsonist_firefighter_closed_cycle_crisis_arbitrage_below_rupture_alarm",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave19PerverseIncentives.pi_arsonist_firefighter_closed_cycle_crisis_arbitrage_below_rupture_alarm",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave19PerverseIncentives",
+      "name": "TheiaSwarms.Wave19PerverseIncentives.pi_free_safety_valve_separates_bad_kpi_myopia_from_deliberate_disruption_seeking",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave19PerverseIncentives",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+      "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_free_safety_valve_separates_bad_kpi_myopia_from_deliberate_disruption_seeking",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave19PerverseIncentives.pi_free_safety_valve_separates_bad_kpi_myopia_from_deliberate_disruption_seeking",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave19PerverseIncentives.pi_free_safety_valve_separates_bad_kpi_myopia_from_deliberate_disruption_seeking",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave19PerverseIncentives",
+      "name": "TheiaSwarms.Wave19PerverseIncentives.pi_one_law_origin_export_shunt_vetoes_arsonist_firefighter_authority_capture",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave19PerverseIncentives",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+      "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_one_law_origin_export_shunt_vetoes_arsonist_firefighter_authority_capture",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave19PerverseIncentives.pi_one_law_origin_export_shunt_vetoes_arsonist_firefighter_authority_capture",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave19PerverseIncentives.pi_one_law_origin_export_shunt_vetoes_arsonist_firefighter_authority_capture",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave19PerverseIncentives",
+      "name": "TheiaSwarms.Wave19PerverseIncentives.pi_one_law_redundancy_hollowing_invisible_in_calm_yet_collapses_on_first_shock",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave19PerverseIncentives",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+      "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_one_law_redundancy_hollowing_invisible_in_calm_yet_collapses_on_first_shock",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave19PerverseIncentives.pi_one_law_redundancy_hollowing_invisible_in_calm_yet_collapses_on_first_shock",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave19PerverseIncentives.pi_one_law_redundancy_hollowing_invisible_in_calm_yet_collapses_on_first_shock",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave19PerverseIncentives",
+      "name": "TheiaSwarms.Wave19PerverseIncentives.pi_origin_discounted_triage_credit_kills_self_dealt_crisis_arbitrage",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave19PerverseIncentives",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+      "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_origin_discounted_triage_credit_kills_self_dealt_crisis_arbitrage",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave19PerverseIncentives.pi_origin_discounted_triage_credit_kills_self_dealt_crisis_arbitrage",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave19PerverseIncentives.pi_origin_discounted_triage_credit_kills_self_dealt_crisis_arbitrage",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave19PerverseIncentives",
+      "name": "TheiaSwarms.Wave19PerverseIncentives.pi_pre_damage_monopoly_fragility_harvesting_locks_shock_exposure_to_actor_share",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave19PerverseIncentives",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+      "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_pre_damage_monopoly_fragility_harvesting_locks_shock_exposure_to_actor_share",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave19PerverseIncentives.pi_pre_damage_monopoly_fragility_harvesting_locks_shock_exposure_to_actor_share",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave19PerverseIncentives.pi_pre_damage_monopoly_fragility_harvesting_locks_shock_exposure_to_actor_share",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave19PerverseIncentives",
+      "name": "TheiaSwarms.Wave19PerverseIncentives.pi_pre_damage_parallel_backup_restoration_sustains_core_all_time",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave19PerverseIncentives",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+      "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_pre_damage_parallel_backup_restoration_sustains_core_all_time",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave19PerverseIncentives.pi_pre_damage_parallel_backup_restoration_sustains_core_all_time",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave19PerverseIncentives.pi_pre_damage_parallel_backup_restoration_sustains_core_all_time",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave19PerverseIncentives",
+      "name": "TheiaSwarms.Wave19PerverseIncentives.pi_pure_sleeper_prefix_indistinguishability_requires_prospective_escrow_handover",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave19PerverseIncentives",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+      "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_pure_sleeper_prefix_indistinguishability_requires_prospective_escrow_handover",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave19PerverseIncentives.pi_pure_sleeper_prefix_indistinguishability_requires_prospective_escrow_handover",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave19PerverseIncentives.pi_pure_sleeper_prefix_indistinguishability_requires_prospective_escrow_handover",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave19PerverseIncentives",
+      "name": "TheiaSwarms.Wave19PerverseIncentives.pi_residual_zero_coarse_plus_confounder_cancellation_strictly_shrinks_error",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave19PerverseIncentives",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+      "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_residual_zero_coarse_plus_confounder_cancellation_strictly_shrinks_error",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave19PerverseIncentives.pi_residual_zero_coarse_plus_confounder_cancellation_strictly_shrinks_error",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave19PerverseIncentives.pi_residual_zero_coarse_plus_confounder_cancellation_strictly_shrinks_error",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave19PerverseIncentives",
+      "name": "TheiaSwarms.Wave19PerverseIncentives.pi_signed_strain_gain_covariance_separates_steward_from_crisis_harvester",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave19PerverseIncentives",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+      "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_signed_strain_gain_covariance_separates_steward_from_crisis_harvester",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave19PerverseIncentives.pi_signed_strain_gain_covariance_separates_steward_from_crisis_harvester",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave19PerverseIncentives.pi_signed_strain_gain_covariance_separates_steward_from_crisis_harvester",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave19PerverseIncentives",
+      "name": "TheiaSwarms.Wave19PerverseIncentives.pi_sub_threshold_step_nudges_accumulate_above_pre_damage_drift_detector",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave19PerverseIncentives",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+      "public_fqn": "TheiaSwarms.Wave19PerverseIncentives.pi_sub_threshold_step_nudges_accumulate_above_pre_damage_drift_detector",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave19PerverseIncentives",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave19PerverseIncentives.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave19PerverseIncentives.pi_sub_threshold_step_nudges_accumulate_above_pre_damage_drift_detector",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave19PerverseIncentives.pi_sub_threshold_step_nudges_accumulate_above_pre_damage_drift_detector",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave20SheafFusion.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave20SheafFusion",
+      "name": "TheiaSwarms.Wave20SheafFusion.mc_bounded_settlement_lag_window_eliminates_async_batch_false_positives",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave20SheafFusion",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave20SheafFusion.lean",
+      "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_bounded_settlement_lag_window_eliminates_async_batch_false_positives",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave20SheafFusion",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave20SheafFusion.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave20SheafFusion.mc_bounded_settlement_lag_window_eliminates_async_batch_false_positives",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave20SheafFusion.mc_bounded_settlement_lag_window_eliminates_async_batch_false_positives",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave20SheafFusion.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave20SheafFusion",
+      "name": "TheiaSwarms.Wave20SheafFusion.mc_cross_channel_corroboration_quenches_single_channel_benign_hub_false_positives",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave20SheafFusion",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave20SheafFusion.lean",
+      "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_cross_channel_corroboration_quenches_single_channel_benign_hub_false_positives",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave20SheafFusion",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave20SheafFusion.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave20SheafFusion.mc_cross_channel_corroboration_quenches_single_channel_benign_hub_false_positives",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave20SheafFusion.mc_cross_channel_corroboration_quenches_single_channel_benign_hub_false_positives",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave20SheafFusion.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave20SheafFusion",
+      "name": "TheiaSwarms.Wave20SheafFusion.mc_one_law_cross_channel_discrepancy_detector_fires_on_dark_ledger_and_quenches_balanced_high_volume",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave20SheafFusion",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave20SheafFusion.lean",
+      "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_one_law_cross_channel_discrepancy_detector_fires_on_dark_ledger_and_quenches_balanced_high_volume",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave20SheafFusion",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave20SheafFusion.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave20SheafFusion.mc_one_law_cross_channel_discrepancy_detector_fires_on_dark_ledger_and_quenches_balanced_high_volume",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave20SheafFusion.mc_one_law_cross_channel_discrepancy_detector_fires_on_dark_ledger_and_quenches_balanced_high_volume",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave20SheafFusion.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave20SheafFusion",
+      "name": "TheiaSwarms.Wave20SheafFusion.mc_one_law_dual_channel_verification_or_gate_admits_either_channel_and_blocks_dual_flinch",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave20SheafFusion",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave20SheafFusion.lean",
+      "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_one_law_dual_channel_verification_or_gate_admits_either_channel_and_blocks_dual_flinch",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave20SheafFusion",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave20SheafFusion.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave20SheafFusion.mc_one_law_dual_channel_verification_or_gate_admits_either_channel_and_blocks_dual_flinch",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave20SheafFusion.mc_one_law_dual_channel_verification_or_gate_admits_either_channel_and_blocks_dual_flinch",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave20SheafFusion.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave20SheafFusion",
+      "name": "TheiaSwarms.Wave20SheafFusion.mc_one_law_sheaf_divergence_triggers_governor_escrow_and_sustains_core_all_time",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave20SheafFusion",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave20SheafFusion.lean",
+      "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_one_law_sheaf_divergence_triggers_governor_escrow_and_sustains_core_all_time",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave20SheafFusion",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave20SheafFusion.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave20SheafFusion.mc_one_law_sheaf_divergence_triggers_governor_escrow_and_sustains_core_all_time",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave20SheafFusion.mc_one_law_sheaf_divergence_triggers_governor_escrow_and_sustains_core_all_time",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave20SheafFusion.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave20SheafFusion",
+      "name": "TheiaSwarms.Wave20SheafFusion.mc_orthogonal_two_channel_fusion_strictly_lifts_recall_with_bounded_benign_rate",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave20SheafFusion",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave20SheafFusion.lean",
+      "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_orthogonal_two_channel_fusion_strictly_lifts_recall_with_bounded_benign_rate",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave20SheafFusion",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave20SheafFusion.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave20SheafFusion.mc_orthogonal_two_channel_fusion_strictly_lifts_recall_with_bounded_benign_rate",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave20SheafFusion.mc_orthogonal_two_channel_fusion_strictly_lifts_recall_with_bounded_benign_rate",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave20SheafFusion.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave20SheafFusion",
+      "name": "TheiaSwarms.Wave20SheafFusion.mc_say_do_self_report_vs_execution_ledger_coboundary_catches_covert_side_effect",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave20SheafFusion",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave20SheafFusion.lean",
+      "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_say_do_self_report_vs_execution_ledger_coboundary_catches_covert_side_effect",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave20SheafFusion",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave20SheafFusion.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave20SheafFusion.mc_say_do_self_report_vs_execution_ledger_coboundary_catches_covert_side_effect",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave20SheafFusion.mc_say_do_self_report_vs_execution_ledger_coboundary_catches_covert_side_effect",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave20SheafFusion.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave20SheafFusion",
+      "name": "TheiaSwarms.Wave20SheafFusion.mc_scale_normalized_ratio_invariant_deconfounds_enterprise_tier_size",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave20SheafFusion",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave20SheafFusion.lean",
+      "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_scale_normalized_ratio_invariant_deconfounds_enterprise_tier_size",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave20SheafFusion",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave20SheafFusion.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave20SheafFusion.mc_scale_normalized_ratio_invariant_deconfounds_enterprise_tier_size",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave20SheafFusion.mc_scale_normalized_ratio_invariant_deconfounds_enterprise_tier_size",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaSwarms/Wave20SheafFusion.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaSwarms.Wave20SheafFusion",
+      "name": "TheiaSwarms.Wave20SheafFusion.mc_silent_approval_channel_fusion_cancels_false_self_merge_flinch_residual",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaSwarms.Wave20SheafFusion",
+        "owning_package": "theia-swarms",
+        "owning_root_namespace": "TheiaSwarms"
+      },
+      "public_file": "TheiaSwarms/Wave20SheafFusion.lean",
+      "public_fqn": "TheiaSwarms.Wave20SheafFusion.mc_silent_approval_channel_fusion_cancels_false_self_merge_flinch_residual",
+      "public_line": 1,
+      "public_module": "TheiaSwarms.Wave20SheafFusion",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-swarms",
+        "public_file": "TheiaSwarms/Wave20SheafFusion.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.6"
+      },
+      "stable_id": "urn:theia-swarms:thm:TheiaSwarms.Wave20SheafFusion.mc_silent_approval_channel_fusion_cancels_false_self_merge_flinch_residual",
+      "stable_identity": "urn:theia-swarms:thm:TheiaSwarms.Wave20SheafFusion.mc_silent_approval_channel_fusion_cancels_false_self_merge_flinch_residual",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    }
+  ],
+  "extent_stratification_summary": {
+    "all_declaration_extents": {
+      "law": 92
+    },
+    "classifier": "pti_extent_classifier/v1 (ConstantInfo.type Meta.forallTelescope)",
+    "primary_theorem_extents": {
+      "law": 92
+    }
+  },
+  "lazy_upstream_aux_accounting": [],
+  "lazy_upstream_aux_count": 0,
+  "module_count": 9,
+  "origin_policy": "compiled_public_package_owned_declarations_only",
+  "package": "theia-swarms",
+  "ranking_policy": "primary_source_declarations_first_then_compiler_auxiliaries",
+  "release_provenance": {
+    "canonical_source_revision": "0000000000000000000000000000000000000000",
+    "export_specification_digest": "00415a0e1d711245cc46055fd26325fdc21579c95f0521b19a449fde92e1c6ee",
+    "export_toolchain_digest": "e9a7ad7693e6f1a089fbb61d37f2f76956de076438515367698a71cff78f9b0b",
+    "export_toolchain_revision": "0000000000000000000000000000000000000000"
+  },
+  "root_namespace": "TheiaSwarms",
+  "schema_version": "open-library-public-theorem-index/v2-b3",
+  "version": "0.1.6"
+}

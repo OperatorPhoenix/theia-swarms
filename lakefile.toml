@@ -1,0 +1,21 @@
+name = "theia-swarms"
+version = "0.1.6"
+defaultTargets = ["TheiaSwarms"]
+
+[[lean_lib]]
+name = "TheiaSwarms"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.32.1"
+
+[[require]]
+name = "arche"
+git = "https://github.com/OperatorPhoenix/arche-dynamics.git"
+rev = "3cbd3cfec0485488802f16dff85454d3200ad187"
+
+[[require]]
+name = "theia"
+git = "https://github.com/OperatorPhoenix/theia.git"
+rev = "18d6bb9cb1964e4b4ac946be819caa6ba33eebf4"

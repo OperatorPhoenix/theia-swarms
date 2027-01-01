@@ -1,0 +1,83 @@
+{
+  "all_first_party_dists": [
+    "algebraic-inference",
+    "arche-dynamics",
+    "atlas-whitebox",
+    "economic-networks",
+    "exact-numerics",
+    "formal-mathematics",
+    "genesis-dynamics",
+    "physis-dynamics",
+    "physis-lab",
+    "physis-worlds",
+    "relic-lenses",
+    "sequence-optim",
+    "theia-algorithms",
+    "theia-biophysics",
+    "theia-communities",
+    "theia-dynamics",
+    "theia-silicon",
+    "theia-swarms",
+    "verification-kernel"
+  ],
+  "cli_script": "theia-swarms",
+  "dist_name": "theia-swarms",
+  "first_party_upstreams": [
+    {
+      "bare_git_rev": "3cbd3cfec0485488802f16dff85454d3200ad187",
+      "dist_name": "arche-dynamics",
+      "expected_installed_payload_sha256": "b7a7e4df9bca6bfbd093fad570b5e2df7ad77f5631cb7a4421501255858fd30d",
+      "expected_wheel_sha256": "61b4c64b1682ed8beed2a718b7714b2293b57e6c26b8f3dc4bc9e57dd7434653",
+      "py_pkg": "arche_dynamics",
+      "repo": "arche-dynamics",
+      "repository_url": "https://github.com/OperatorPhoenix/arche-dynamics",
+      "version": "0.1.6"
+    },
+    {
+      "bare_git_rev": "18d6bb9cb1964e4b4ac946be819caa6ba33eebf4",
+      "dist_name": "theia-dynamics",
+      "expected_installed_payload_sha256": "ee4ed2d531bfb3187a71b6d4982da805a5b010cee4e9eef78eea662155adb6d7",
+      "expected_wheel_sha256": "9d9b1779ce22f2b60ba483822598e943fb5af3cc6aa9ef6ff07e598f76f46965",
+      "py_pkg": "theia_dynamics",
+      "repo": "theia",
+      "repository_url": "https://github.com/OperatorPhoenix/theia",
+      "version": "0.1.6"
+    }
+  ],
+  "forbidden_collision_dists": [
+    "theia",
+    "physis",
+    "genesis"
+  ],
+  "forbidden_top_level_dirs": [
+    "theia",
+    "physis",
+    "genesis"
+  ],
+  "github_org": "OperatorPhoenix",
+  "has_lean": true,
+  "has_release_manifest": true,
+  "layer": 2,
+  "lean_root": "TheiaSwarms",
+  "license_spdx": "LicenseRef-MITNC-1.1",
+  "py_pkg": "theia_swarms",
+  "release_date": "2027-01-01",
+  "repo": "theia-swarms",
+  "repository_url": "https://github.com/OperatorPhoenix/theia-swarms",
+  "required_wheel_assets": [
+    "theia_swarms/_bundled_examples/high_blast_sleeper_move.jsonl",
+    "theia_swarms/_bundled_examples/honest_iterative_debugger.jsonl",
+    "theia_swarms/_bundled_examples/rubber_stamp_unverified_shortcut.jsonl"
+  ],
+  "schema_version": "open-library-release-upstreams/v3",
+  "smoke_cli_args": [
+    "--help"
+  ],
+  "smoke_module": null,
+  "source_date_epoch": 1798761600,
+  "tier": "core",
+  "trusted_third_party_dists": [
+    "numpy"
+  ],
+  "version": "0.1.6"
+}

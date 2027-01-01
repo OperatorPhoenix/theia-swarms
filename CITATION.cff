@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: If you use this software, formal proof library, or research manuscript collection, please cite
+  it using the metadata below (released under MITNC-1.1).
+type: software
+title: 'THEIA Swarms (theia-swarms): Multi-Agent Governance, Sheaf Incentive Diagnostics, and Timelock
+  Escrow'
+version: 0.1.6
+date-released: '2027-01-01'
+authors:
+- family-names: Phoenix
+  alias: OperatorPhoenix
+  website: https://github.com/OperatorPhoenix
+repository-code: https://github.com/OperatorPhoenix/theia-swarms
+url: https://github.com/OperatorPhoenix/open-library
+license-url: https://github.com/OperatorPhoenix/theia-swarms/blob/main/LICENSE
+abstract: Standalone Lean 4 and Python governance spoke over `theia-dynamics` detecting covert dark-ledger
+  actions, crisis arbitrage, and collinear clone committees from action-verification graphs, paired with
+  blast-radius-proportional timelock escrow and clean-leaf zero-wait exemptions.
+keywords:
+- theia-swarms
+- multi-agent-governance
+- incentive-diagnostics
+- timelock-escrow
+- cellular-sheaves
+- lean4
+references:
+- type: report
+  title: 'P06: Zero-Text Community Behavioral Veils, Multi-Organ Exact Repair Scheduling, Cellular-Sheaf
+    Incentive Diagnostics, and Constitutional Timelock Swarm Governance'
+  authors:
+  - family-names: Phoenix
+    alias: OperatorPhoenix
+    website: https://github.com/OperatorPhoenix
+  year: 2027
+  url: https://github.com/OperatorPhoenix/open-library/blob/main/papers/manuscripts/P06_community_behavioral_veil_and_swarm_governance.md
